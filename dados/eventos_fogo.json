@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T22:47:42.693173Z",
+  "atualizado_em": "2026-12-05T03:52:06.424620Z",
   "eventos": [
     {
       "id_evento": 7233265,
@@ -47315,7 +47315,7 @@
     },
     {
       "id_evento": 7268386,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-03T15:45:00Z",
       "dt_maxima": "2026-12-04T03:38:00Z",
       "dt_ultima_visao": "2026-12-04T03:38:00Z",
