@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-14T11:02:41Z",
-  "ultima_tentativa": "2026-12-14T11:02:41Z",
+  "atualizado_em": "2026-12-15T08:32:03Z",
+  "ultima_tentativa": "2026-12-15T08:32:03Z",
   "disponivel": true,
   "consulta_ok": true,
   "avisos": [
@@ -9,10 +9,10 @@
       "tipo": "Onda de Calor",
       "severidade": "Grande Perigo",
       "inicio": "2026-12-09",
-      "fim": "2026-12-14",
+      "fim": "2026-12-16",
       "hora_inicio": "10:55",
       "hora_fim": "23:59",
-      "janela": "2026-12-09 10:55 até 2026-12-14 23:59",
+      "janela": "2026-12-09 10:55 até 2026-12-16 23:59",
       "descricao": "Onda de Calor",
       "riscos": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias.",
       "instrucoes": "Contate a Defesa Civil (telefone: 199).",
