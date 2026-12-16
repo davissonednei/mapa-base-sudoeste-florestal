@@ -1,8 +1,8 @@
 {
   "atualizado_em": "2026-12-15T08:32:03Z",
-  "ultima_tentativa": "2026-12-15T08:32:03Z",
+  "ultima_tentativa": "2026-12-16T03:54:32Z",
+  "consulta_ok": false,
   "disponivel": true,
-  "consulta_ok": true,
   "avisos": [
     {
       "id": "28863",
@@ -52,5 +52,6 @@
       "url": "https://avisos.inmet.gov.br/28863"
     }
   ],
-  "fonte": "INMET (apenas avisos vigentes no instante da consulta)"
+  "fonte": "INMET (dados preservados da última consulta bem-sucedida)",
+  "erro": "HTTPSConnectionPool(host='apiprevmet3.inmet.gov.br', port=443): Max retries exceeded with url: /avisos/ativos (Caused by ConnectTimeoutError(<HTTPSConnection(ho"
 }
