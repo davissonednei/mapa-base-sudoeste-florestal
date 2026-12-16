@@ -1,18 +1,18 @@
 {
-  "atualizado_em": "2026-12-15T08:32:03Z",
-  "ultima_tentativa": "2026-12-16T15:17:18Z",
-  "consulta_ok": false,
+  "atualizado_em": "2026-12-16T22:40:14Z",
+  "ultima_tentativa": "2026-12-16T22:40:14Z",
   "disponivel": true,
+  "consulta_ok": true,
   "avisos": [
     {
       "id": "28863",
       "tipo": "Onda de Calor",
       "severidade": "Grande Perigo",
       "inicio": "2026-12-09",
-      "fim": "2026-12-16",
+      "fim": "2026-12-17",
       "hora_inicio": "10:55",
       "hora_fim": "23:59",
-      "janela": "2026-12-09 10:55 até 2026-12-16 23:59",
+      "janela": "2026-12-09 10:55 até 2026-12-17 23:59",
       "descricao": "Onda de Calor",
       "riscos": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias.",
       "instrucoes": "Contate a Defesa Civil (telefone: 199).",
@@ -52,6 +52,5 @@
       "url": "https://avisos.inmet.gov.br/28863"
     }
   ],
-  "fonte": "INMET (dados preservados da última consulta bem-sucedida)",
-  "erro": "HTTPSConnectionPool(host='apiprevmet3.inmet.gov.br', port=443): Max retries exceeded with url: /avisos/ativos (Caused by ConnectTimeoutError(<HTTPSConnection(ho"
+  "fonte": "INMET (apenas avisos vigentes no instante da consulta)"
 }
