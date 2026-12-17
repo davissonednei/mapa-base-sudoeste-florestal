@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T16:07:18Z",
+  "atualizado_em": "2026-12-17T20:32:03Z",
   "disponivel": true,
   "completo": true,
   "municipios_esperados": 57,
@@ -12,36 +12,16 @@
       "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.0,
       "proximas_48h_mm": 0.1,
-      "proximas_72h_mm": 0.3,
-      "probabilidade_max_24h_pct": 2,
+      "proximas_72h_mm": 0.1,
+      "probabilidade_max_24h_pct": 1,
       "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 33.9,
-      "umidade_pct": 31.0,
-      "vento_kmh": 10.6,
+      "temperatura_c": 32.3,
+      "umidade_pct": 29.0,
+      "vento_kmh": 11.7,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          1
-        ],
-        [
-          1797526800,
-          0.0,
-          2
-        ],
-        [
-          1797530400,
-          0.0,
-          2
-        ],
-        [
-          1797534000,
-          0.0,
-          2
-        ],
         [
           1797537600,
           0.0,
@@ -259,7 +239,7 @@
         ],
         [
           1797692400,
-          0.1,
+          0.0,
           0
         ],
         [
@@ -269,7 +249,7 @@
         ],
         [
           1797699600,
-          0.1,
+          0.0,
           12
         ],
         [
@@ -381,6 +361,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          2
+        ],
+        [
+          1797786000,
+          0.0,
+          4
+        ],
+        [
+          1797789600,
+          0.0,
+          6
+        ],
+        [
+          1797793200,
+          0.0,
+          6
         ]
       ]
     },
@@ -389,39 +389,19 @@
       "codigo_ibge": "2902906",
       "lat": -14.9164,
       "lng": -40.57455,
-      "passadas_24h_estimativa_mm": 0.1,
-      "proximas_24h_mm": 0.3,
-      "proximas_48h_mm": 0.3,
-      "proximas_72h_mm": 0.3,
-      "probabilidade_max_24h_pct": 27,
-      "pico_horario_72h_mm": 0.3,
-      "temperatura_c": 33.0,
-      "umidade_pct": 33.0,
-      "vento_kmh": 6.3,
+      "passadas_24h_estimativa_mm": 0.3,
+      "proximas_24h_mm": 0.0,
+      "proximas_48h_mm": 0.0,
+      "proximas_72h_mm": 0.0,
+      "probabilidade_max_24h_pct": 15,
+      "pico_horario_72h_mm": 0.0,
+      "temperatura_c": 27.0,
+      "umidade_pct": 59.0,
+      "vento_kmh": 13.0,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          12
-        ],
-        [
-          1797526800,
-          0.0,
-          22
-        ],
-        [
-          1797530400,
-          0.0,
-          27
-        ],
-        [
-          1797534000,
-          0.3,
-          23
-        ],
         [
           1797537600,
           0.0,
@@ -761,6 +741,26 @@
           1797778800,
           0.0,
           16
+        ],
+        [
+          1797782400,
+          0.0,
+          18
+        ],
+        [
+          1797786000,
+          0.0,
+          19
+        ],
+        [
+          1797789600,
+          0.0,
+          18
+        ],
+        [
+          1797793200,
+          0.0,
+          15
         ]
       ]
     },
@@ -771,37 +771,17 @@
       "lng": -41.2106,
       "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.0,
-      "proximas_48h_mm": 0.0,
-      "proximas_72h_mm": 0.0,
-      "probabilidade_max_24h_pct": 2,
-      "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 35.8,
-      "umidade_pct": 31.0,
-      "vento_kmh": 7.3,
+      "proximas_48h_mm": 0.1,
+      "proximas_72h_mm": 0.1,
+      "probabilidade_max_24h_pct": 6,
+      "pico_horario_72h_mm": 0.1,
+      "temperatura_c": 33.3,
+      "umidade_pct": 34.0,
+      "vento_kmh": 16.0,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          1
-        ],
-        [
-          1797526800,
-          0.0,
-          2
-        ],
-        [
-          1797530400,
-          0.0,
-          2
-        ],
-        [
-          1797534000,
-          0.0,
-          2
-        ],
         [
           1797537600,
           0.0,
@@ -1024,7 +1004,7 @@
         ],
         [
           1797696000,
-          0.0,
+          0.1,
           8
         ],
         [
@@ -1141,6 +1121,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          1
+        ],
+        [
+          1797786000,
+          0.0,
+          1
+        ],
+        [
+          1797789600,
+          0.0,
+          2
+        ],
+        [
+          1797793200,
+          0.0,
+          2
         ]
       ]
     },
@@ -1155,33 +1155,13 @@
       "proximas_72h_mm": 0.0,
       "probabilidade_max_24h_pct": 0,
       "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 37.3,
+      "temperatura_c": 35.3,
       "umidade_pct": 26.0,
-      "vento_kmh": 11.7,
+      "vento_kmh": 14.2,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          0
-        ],
         [
           1797537600,
           0.0,
@@ -1521,6 +1501,26 @@
           1797778800,
           0.0,
           2
+        ],
+        [
+          1797782400,
+          0.0,
+          3
+        ],
+        [
+          1797786000,
+          0.0,
+          5
+        ],
+        [
+          1797789600,
+          0.0,
+          6
+        ],
+        [
+          1797793200,
+          0.0,
+          7
         ]
       ]
     },
@@ -1529,42 +1529,22 @@
       "codigo_ibge": "2906709",
       "lat": -15.3315,
       "lng": -41.24555,
-      "passadas_24h_estimativa_mm": 0.1,
-      "proximas_24h_mm": 0.3,
-      "proximas_48h_mm": 1.2,
-      "proximas_72h_mm": 1.2,
-      "probabilidade_max_24h_pct": 12,
-      "pico_horario_72h_mm": 0.7,
-      "temperatura_c": 33.5,
-      "umidade_pct": 36.0,
-      "vento_kmh": 5.9,
+      "passadas_24h_estimativa_mm": 0.2,
+      "proximas_24h_mm": 0.2,
+      "proximas_48h_mm": 0.2,
+      "proximas_72h_mm": 0.2,
+      "probabilidade_max_24h_pct": 31,
+      "pico_horario_72h_mm": 0.2,
+      "temperatura_c": 29.9,
+      "umidade_pct": 45.0,
+      "vento_kmh": 17.1,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
         [
-          1797523200,
-          0.0,
-          10
-        ],
-        [
-          1797526800,
-          0.0,
-          12
-        ],
-        [
-          1797530400,
-          0.0,
-          12
-        ],
-        [
-          1797534000,
-          0.0,
-          10
-        ],
-        [
           1797537600,
-          0.2,
+          0.0,
           7
         ],
         [
@@ -1659,22 +1639,22 @@
         ],
         [
           1797606000,
-          0.1,
+          0.0,
           0
         ],
         [
           1797609600,
-          0.1,
+          0.0,
           10
         ],
         [
           1797613200,
-          0.1,
+          0.2,
           24
         ],
         [
           1797616800,
-          0.7,
+          0.0,
           31
         ],
         [
@@ -1901,6 +1881,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -1912,36 +1912,16 @@
       "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.0,
       "proximas_48h_mm": 0.0,
-      "proximas_72h_mm": 0.4,
+      "proximas_72h_mm": 0.0,
       "probabilidade_max_24h_pct": 0,
-      "pico_horario_72h_mm": 0.3,
-      "temperatura_c": 35.3,
-      "umidade_pct": 32.0,
-      "vento_kmh": 8.8,
+      "pico_horario_72h_mm": 0.0,
+      "temperatura_c": 33.7,
+      "umidade_pct": 28.0,
+      "vento_kmh": 9.0,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          0
-        ],
         [
           1797537600,
           0.0,
@@ -2164,12 +2144,12 @@
         ],
         [
           1797696000,
-          0.3,
+          0.0,
           7
         ],
         [
           1797699600,
-          0.1,
+          0.0,
           16
         ],
         [
@@ -2281,6 +2261,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          1
+        ],
+        [
+          1797786000,
+          0.0,
+          3
+        ],
+        [
+          1797789600,
+          0.0,
+          4
+        ],
+        [
+          1797793200,
+          0.0,
+          4
         ]
       ]
     },
@@ -2289,39 +2289,19 @@
       "codigo_ibge": "2910404",
       "lat": -15.53485,
       "lng": -40.9368,
-      "passadas_24h_estimativa_mm": 0.3,
-      "proximas_24h_mm": 0.0,
-      "proximas_48h_mm": 0.0,
-      "proximas_72h_mm": 0.0,
-      "probabilidade_max_24h_pct": 20,
-      "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 35.3,
-      "umidade_pct": 29.0,
-      "vento_kmh": 9.0,
+      "passadas_24h_estimativa_mm": 0.2,
+      "proximas_24h_mm": 0.5,
+      "proximas_48h_mm": 0.5,
+      "proximas_72h_mm": 0.7,
+      "probabilidade_max_24h_pct": 12,
+      "pico_horario_72h_mm": 0.3,
+      "temperatura_c": 31.2,
+      "umidade_pct": 41.0,
+      "vento_kmh": 15.0,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          20
-        ],
-        [
-          1797526800,
-          0.0,
-          17
-        ],
-        [
-          1797530400,
-          0.0,
-          14
-        ],
-        [
-          1797534000,
-          0.0,
-          13
-        ],
         [
           1797537600,
           0.0,
@@ -2424,12 +2404,12 @@
         ],
         [
           1797609600,
-          0.0,
+          0.2,
           4
         ],
         [
           1797613200,
-          0.0,
+          0.3,
           9
         ],
         [
@@ -2639,7 +2619,7 @@
         ],
         [
           1797764400,
-          0.0,
+          0.2,
           0
         ],
         [
@@ -2661,6 +2641,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          1
+        ],
+        [
+          1797786000,
+          0.0,
+          1
+        ],
+        [
+          1797789600,
+          0.0,
+          2
+        ],
+        [
+          1797793200,
+          0.0,
+          2
         ]
       ]
     },
@@ -2669,39 +2669,19 @@
       "codigo_ibge": "2924702",
       "lat": -15.0021,
       "lng": -41.7105,
-      "passadas_24h_estimativa_mm": 0.3,
+      "passadas_24h_estimativa_mm": 0.1,
       "proximas_24h_mm": 0.0,
       "proximas_48h_mm": 0.1,
-      "proximas_72h_mm": 0.3,
-      "probabilidade_max_24h_pct": 15,
+      "proximas_72h_mm": 0.1,
+      "probabilidade_max_24h_pct": 8,
       "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 35.1,
-      "umidade_pct": 33.0,
-      "vento_kmh": 8.0,
+      "temperatura_c": 33.2,
+      "umidade_pct": 32.0,
+      "vento_kmh": 12.3,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          15
-        ],
-        [
-          1797526800,
-          0.0,
-          8
-        ],
-        [
-          1797530400,
-          0.0,
-          4
-        ],
-        [
-          1797534000,
-          0.0,
-          4
-        ],
         [
           1797537600,
           0.0,
@@ -2919,7 +2899,7 @@
         ],
         [
           1797692400,
-          0.1,
+          0.0,
           0
         ],
         [
@@ -2929,7 +2909,7 @@
         ],
         [
           1797699600,
-          0.1,
+          0.0,
           24
         ],
         [
@@ -3041,6 +3021,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -3051,37 +3051,17 @@
       "lng": -40.46215,
       "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.0,
-      "proximas_48h_mm": 0.2,
-      "proximas_72h_mm": 0.2,
-      "probabilidade_max_24h_pct": 6,
-      "pico_horario_72h_mm": 0.2,
-      "temperatura_c": 32.6,
-      "umidade_pct": 29.0,
-      "vento_kmh": 7.1,
+      "proximas_48h_mm": 0.0,
+      "proximas_72h_mm": 0.0,
+      "probabilidade_max_24h_pct": 33,
+      "pico_horario_72h_mm": 0.0,
+      "temperatura_c": 26.6,
+      "umidade_pct": 63.0,
+      "vento_kmh": 13.1,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          2
-        ],
-        [
-          1797526800,
-          0.0,
-          2
-        ],
-        [
-          1797530400,
-          0.0,
-          2
-        ],
-        [
-          1797534000,
-          0.0,
-          3
-        ],
         [
           1797537600,
           0.0,
@@ -3194,7 +3174,7 @@
         ],
         [
           1797616800,
-          0.2,
+          0.0,
           33
         ],
         [
@@ -3421,6 +3401,26 @@
           1797778800,
           0.0,
           8
+        ],
+        [
+          1797782400,
+          0.0,
+          9
+        ],
+        [
+          1797786000,
+          0.0,
+          10
+        ],
+        [
+          1797789600,
+          0.0,
+          10
+        ],
+        [
+          1797793200,
+          0.0,
+          9
         ]
       ]
     },
@@ -3433,35 +3433,15 @@
       "proximas_24h_mm": 0.0,
       "proximas_48h_mm": 0.0,
       "proximas_72h_mm": 0.0,
-      "probabilidade_max_24h_pct": 2,
+      "probabilidade_max_24h_pct": 6,
       "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 34.2,
-      "umidade_pct": 25.0,
-      "vento_kmh": 8.9,
+      "temperatura_c": 28.2,
+      "umidade_pct": 57.0,
+      "vento_kmh": 18.8,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          1
-        ],
         [
           1797537600,
           0.0,
@@ -3801,6 +3781,26 @@
           1797778800,
           0.0,
           6
+        ],
+        [
+          1797782400,
+          0.0,
+          8
+        ],
+        [
+          1797786000,
+          0.0,
+          9
+        ],
+        [
+          1797789600,
+          0.0,
+          10
+        ],
+        [
+          1797793200,
+          0.0,
+          8
         ]
       ]
     },
@@ -3810,38 +3810,18 @@
       "lat": -15.0968,
       "lng": -41.4893,
       "passadas_24h_estimativa_mm": 0.4,
-      "proximas_24h_mm": 0.0,
-      "proximas_48h_mm": 0.1,
+      "proximas_24h_mm": 0.1,
+      "proximas_48h_mm": 0.2,
       "proximas_72h_mm": 0.2,
-      "probabilidade_max_24h_pct": 6,
+      "probabilidade_max_24h_pct": 2,
       "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 34.7,
-      "umidade_pct": 29.0,
-      "vento_kmh": 8.4,
+      "temperatura_c": 33.0,
+      "umidade_pct": 27.0,
+      "vento_kmh": 12.4,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          2
-        ],
-        [
-          1797526800,
-          0.0,
-          5
-        ],
-        [
-          1797530400,
-          0.0,
-          6
-        ],
-        [
-          1797534000,
-          0.0,
-          5
-        ],
         [
           1797537600,
           0.0,
@@ -3939,7 +3919,7 @@
         ],
         [
           1797606000,
-          0.0,
+          0.1,
           0
         ],
         [
@@ -4059,7 +4039,7 @@
         ],
         [
           1797692400,
-          0.1,
+          0.0,
           0
         ],
         [
@@ -4074,12 +4054,12 @@
         ],
         [
           1797703200,
-          0.0,
+          0.1,
           25
         ],
         [
           1797706800,
-          0.1,
+          0.0,
           21
         ],
         [
@@ -4181,6 +4161,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          1
+        ],
+        [
+          1797786000,
+          0.0,
+          1
+        ],
+        [
+          1797789600,
+          0.0,
+          2
+        ],
+        [
+          1797793200,
+          0.0,
+          2
         ]
       ]
     },
@@ -4189,39 +4189,19 @@
       "codigo_ibge": "2933307",
       "lat": -15.07335,
       "lng": -40.8485,
-      "passadas_24h_estimativa_mm": 0.0,
+      "passadas_24h_estimativa_mm": 0.7,
       "proximas_24h_mm": 0.0,
-      "proximas_48h_mm": 0.4,
-      "proximas_72h_mm": 0.5,
-      "probabilidade_max_24h_pct": 22,
-      "pico_horario_72h_mm": 0.2,
-      "temperatura_c": 33.5,
-      "umidade_pct": 34.0,
-      "vento_kmh": 6.3,
+      "proximas_48h_mm": 0.0,
+      "proximas_72h_mm": 0.1,
+      "probabilidade_max_24h_pct": 25,
+      "pico_horario_72h_mm": 0.1,
+      "temperatura_c": 29.5,
+      "umidade_pct": 49.0,
+      "vento_kmh": 12.9,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          12
-        ],
-        [
-          1797526800,
-          0.0,
-          19
-        ],
-        [
-          1797530400,
-          0.0,
-          22
-        ],
-        [
-          1797534000,
-          0.0,
-          18
-        ],
         [
           1797537600,
           0.0,
@@ -4324,17 +4304,17 @@
         ],
         [
           1797609600,
-          0.1,
+          0.0,
           10
         ],
         [
           1797613200,
-          0.2,
+          0.0,
           20
         ],
         [
           1797616800,
-          0.1,
+          0.0,
           25
         ],
         [
@@ -4514,7 +4494,7 @@
         ],
         [
           1797746400,
-          0.0,
+          0.1,
           0
         ],
         [
@@ -4534,7 +4514,7 @@
         ],
         [
           1797760800,
-          0.1,
+          0.0,
           3
         ],
         [
@@ -4561,6 +4541,26 @@
           1797778800,
           0.0,
           6
+        ],
+        [
+          1797782400,
+          0.0,
+          9
+        ],
+        [
+          1797786000,
+          0.0,
+          14
+        ],
+        [
+          1797789600,
+          0.0,
+          16
+        ],
+        [
+          1797793200,
+          0.0,
+          14
         ]
       ]
     },
@@ -4569,39 +4569,19 @@
       "codigo_ibge": "2900108",
       "lat": -13.29665,
       "lng": -41.75445,
-      "passadas_24h_estimativa_mm": 0.3,
+      "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.0,
       "proximas_48h_mm": 0.0,
       "proximas_72h_mm": 0.0,
       "probabilidade_max_24h_pct": 2,
       "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 34.9,
-      "umidade_pct": 24.0,
-      "vento_kmh": 14.0,
+      "temperatura_c": 31.4,
+      "umidade_pct": 27.0,
+      "vento_kmh": 14.3,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          0
-        ],
         [
           1797537600,
           0.0,
@@ -4939,6 +4919,26 @@
         ],
         [
           1797778800,
+          0.0,
+          0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
           0.0,
           0
         ]
@@ -4952,36 +4952,16 @@
       "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.0,
       "proximas_48h_mm": 0.0,
-      "proximas_72h_mm": 0.6,
+      "proximas_72h_mm": 0.0,
       "probabilidade_max_24h_pct": 2,
-      "pico_horario_72h_mm": 0.3,
-      "temperatura_c": 36.7,
-      "umidade_pct": 29.0,
-      "vento_kmh": 10.4,
+      "pico_horario_72h_mm": 0.0,
+      "temperatura_c": 35.1,
+      "umidade_pct": 23.0,
+      "vento_kmh": 17.3,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          0
-        ],
         [
           1797537600,
           0.0,
@@ -5204,17 +5184,17 @@
         ],
         [
           1797696000,
-          0.1,
+          0.0,
           1
         ],
         [
           1797699600,
-          0.3,
+          0.0,
           3
         ],
         [
           1797703200,
-          0.2,
+          0.0,
           4
         ],
         [
@@ -5321,6 +5301,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          1
         ]
       ]
     },
@@ -5332,36 +5332,16 @@
       "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.0,
       "proximas_48h_mm": 0.0,
-      "proximas_72h_mm": 0.2,
+      "proximas_72h_mm": 1.7,
       "probabilidade_max_24h_pct": 0,
-      "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 36.0,
-      "umidade_pct": 31.0,
-      "vento_kmh": 7.9,
+      "pico_horario_72h_mm": 0.3,
+      "temperatura_c": 32.6,
+      "umidade_pct": 37.0,
+      "vento_kmh": 5.3,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          0
-        ],
         [
           1797537600,
           0.0,
@@ -5644,47 +5624,47 @@
         ],
         [
           1797739200,
-          0.0,
+          0.1,
           1
         ],
         [
           1797742800,
-          0.0,
+          0.1,
           1
         ],
         [
           1797746400,
-          0.0,
+          0.1,
           2
         ],
         [
           1797750000,
-          0.0,
+          0.2,
           2
         ],
         [
           1797753600,
-          0.0,
+          0.3,
           2
         ],
         [
           1797757200,
-          0.0,
+          0.3,
           2
         ],
         [
           1797760800,
-          0.1,
+          0.3,
           1
         ],
         [
           1797764400,
-          0.1,
+          0.2,
           1
         ],
         [
           1797768000,
-          0.0,
+          0.1,
           0
         ],
         [
@@ -5701,6 +5681,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          2
+        ],
+        [
+          1797786000,
+          0.0,
+          4
+        ],
+        [
+          1797789600,
+          0.0,
+          6
+        ],
+        [
+          1797793200,
+          0.0,
+          6
         ]
       ]
     },
@@ -5709,39 +5709,19 @@
       "codigo_ibge": "2904605",
       "lat": -14.21285,
       "lng": -41.7027,
-      "passadas_24h_estimativa_mm": 0.3,
+      "passadas_24h_estimativa_mm": 0.2,
       "proximas_24h_mm": 0.0,
-      "proximas_48h_mm": 0.0,
+      "proximas_48h_mm": 0.1,
       "proximas_72h_mm": 0.1,
-      "probabilidade_max_24h_pct": 13,
+      "probabilidade_max_24h_pct": 6,
       "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 36.9,
-      "umidade_pct": 28.0,
-      "vento_kmh": 10.2,
+      "temperatura_c": 35.4,
+      "umidade_pct": 24.0,
+      "vento_kmh": 16.4,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          12
-        ],
-        [
-          1797526800,
-          0.0,
-          13
-        ],
-        [
-          1797530400,
-          0.0,
-          12
-        ],
-        [
-          1797534000,
-          0.0,
-          9
-        ],
         [
           1797537600,
           0.0,
@@ -6081,6 +6061,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -6090,41 +6090,21 @@
       "lat": -14.4915,
       "lng": -42.33735,
       "passadas_24h_estimativa_mm": 0.1,
-      "proximas_24h_mm": 0.2,
-      "proximas_48h_mm": 0.4,
-      "proximas_72h_mm": 0.4,
+      "proximas_24h_mm": 0.1,
+      "proximas_48h_mm": 0.1,
+      "proximas_72h_mm": 0.1,
       "probabilidade_max_24h_pct": 25,
-      "pico_horario_72h_mm": 0.2,
-      "temperatura_c": 37.3,
+      "pico_horario_72h_mm": 0.1,
+      "temperatura_c": 35.0,
       "umidade_pct": 24.0,
-      "vento_kmh": 3.3,
+      "vento_kmh": 14.0,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
         [
-          1797523200,
-          0.0,
-          18
-        ],
-        [
-          1797526800,
-          0.0,
-          14
-        ],
-        [
-          1797530400,
-          0.0,
-          12
-        ],
-        [
-          1797534000,
-          0.1,
-          16
-        ],
-        [
           1797537600,
-          0.1,
+          0.0,
           23
         ],
         [
@@ -6219,7 +6199,7 @@
         ],
         [
           1797606000,
-          0.0,
+          0.1,
           0
         ],
         [
@@ -6239,7 +6219,7 @@
         ],
         [
           1797620400,
-          0.2,
+          0.0,
           7
         ],
         [
@@ -6459,6 +6439,26 @@
         ],
         [
           1797778800,
+          0.0,
+          0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
           0.0,
           0
         ]
@@ -6470,38 +6470,18 @@
       "lat": -13.23095,
       "lng": -42.30135,
       "passadas_24h_estimativa_mm": 0.0,
-      "proximas_24h_mm": 0.0,
-      "proximas_48h_mm": 0.7,
-      "proximas_72h_mm": 0.7,
+      "proximas_24h_mm": 0.1,
+      "proximas_48h_mm": 0.2,
+      "proximas_72h_mm": 0.2,
       "probabilidade_max_24h_pct": 12,
-      "pico_horario_72h_mm": 0.5,
-      "temperatura_c": 38.6,
-      "umidade_pct": 22.0,
-      "vento_kmh": 6.8,
+      "pico_horario_72h_mm": 0.1,
+      "temperatura_c": 36.7,
+      "umidade_pct": 24.0,
+      "vento_kmh": 10.1,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          4
-        ],
         [
           1797537600,
           0.0,
@@ -6614,17 +6594,17 @@
         ],
         [
           1797616800,
-          0.2,
+          0.0,
           8
         ],
         [
           1797620400,
-          0.5,
+          0.1,
           10
         ],
         [
           1797624000,
-          0.0,
+          0.1,
           12
         ],
         [
@@ -6841,6 +6821,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -6849,39 +6849,19 @@
       "codigo_ibge": "2908705",
       "lat": -14.92175,
       "lng": -42.0495,
-      "passadas_24h_estimativa_mm": 0.2,
-      "proximas_24h_mm": 0.6,
-      "proximas_48h_mm": 0.6,
-      "proximas_72h_mm": 0.6,
+      "passadas_24h_estimativa_mm": 0.0,
+      "proximas_24h_mm": 0.1,
+      "proximas_48h_mm": 0.1,
+      "proximas_72h_mm": 0.2,
       "probabilidade_max_24h_pct": 10,
-      "pico_horario_72h_mm": 0.5,
-      "temperatura_c": 36.2,
+      "pico_horario_72h_mm": 0.1,
+      "temperatura_c": 34.8,
       "umidade_pct": 28.0,
-      "vento_kmh": 7.9,
+      "vento_kmh": 12.8,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          7
-        ],
-        [
-          1797526800,
-          0.0,
-          3
-        ],
-        [
-          1797530400,
-          0.0,
-          2
-        ],
-        [
-          1797534000,
-          0.0,
-          4
-        ],
         [
           1797537600,
           0.0,
@@ -6889,12 +6869,12 @@
         ],
         [
           1797541200,
-          0.5,
+          0.0,
           10
         ],
         [
           1797544800,
-          0.1,
+          0.0,
           9
         ],
         [
@@ -6999,7 +6979,7 @@
         ],
         [
           1797620400,
-          0.0,
+          0.1,
           2
         ],
         [
@@ -7124,7 +7104,7 @@
         ],
         [
           1797710400,
-          0.0,
+          0.1,
           9
         ],
         [
@@ -7219,6 +7199,26 @@
         ],
         [
           1797778800,
+          0.0,
+          0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
           0.0,
           0
         ]
@@ -7232,36 +7232,16 @@
       "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.1,
       "proximas_48h_mm": 0.3,
-      "proximas_72h_mm": 0.5,
+      "proximas_72h_mm": 0.4,
       "probabilidade_max_24h_pct": 0,
-      "pico_horario_72h_mm": 0.2,
-      "temperatura_c": 38.6,
-      "umidade_pct": 26.0,
-      "vento_kmh": 12.4,
+      "pico_horario_72h_mm": 0.1,
+      "temperatura_c": 36.8,
+      "umidade_pct": 20.0,
+      "vento_kmh": 11.8,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          0
-        ],
         [
           1797537600,
           0.0,
@@ -7449,12 +7429,12 @@
         ],
         [
           1797670800,
-          0.0,
+          0.1,
           0
         ],
         [
           1797674400,
-          0.2,
+          0.1,
           0
         ],
         [
@@ -7484,12 +7464,12 @@
         ],
         [
           1797696000,
-          0.1,
+          0.0,
           0
         ],
         [
           1797699600,
-          0.1,
+          0.0,
           0
         ],
         [
@@ -7584,7 +7564,7 @@
         ],
         [
           1797768000,
-          0.0,
+          0.1,
           0
         ],
         [
@@ -7601,6 +7581,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          2
+        ],
+        [
+          1797786000,
+          0.0,
+          4
+        ],
+        [
+          1797789600,
+          0.0,
+          6
+        ],
+        [
+          1797793200,
+          0.0,
+          6
         ]
       ]
     },
@@ -7609,39 +7609,19 @@
       "codigo_ibge": "2909000",
       "lat": -15.0342,
       "lng": -41.92625,
-      "passadas_24h_estimativa_mm": 0.2,
+      "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.0,
-      "proximas_48h_mm": 0.0,
-      "proximas_72h_mm": 0.0,
+      "proximas_48h_mm": 0.1,
+      "proximas_72h_mm": 0.1,
       "probabilidade_max_24h_pct": 10,
-      "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 36.3,
+      "pico_horario_72h_mm": 0.1,
+      "temperatura_c": 34.6,
       "umidade_pct": 29.0,
-      "vento_kmh": 7.4,
+      "vento_kmh": 13.4,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          7
-        ],
-        [
-          1797526800,
-          0.0,
-          3
-        ],
-        [
-          1797530400,
-          0.0,
-          2
-        ],
-        [
-          1797534000,
-          0.0,
-          4
-        ],
         [
           1797537600,
           0.0,
@@ -7864,7 +7844,7 @@
         ],
         [
           1797696000,
-          0.0,
+          0.1,
           4
         ],
         [
@@ -7981,6 +7961,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -7989,39 +7989,19 @@
       "codigo_ibge": "2910107",
       "lat": -13.83115,
       "lng": -41.7117,
-      "passadas_24h_estimativa_mm": 0.1,
+      "passadas_24h_estimativa_mm": 0.6,
       "proximas_24h_mm": 0.0,
       "proximas_48h_mm": 0.0,
       "proximas_72h_mm": 0.0,
       "probabilidade_max_24h_pct": 14,
       "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 38.9,
-      "umidade_pct": 24.0,
-      "vento_kmh": 5.4,
+      "temperatura_c": 35.9,
+      "umidade_pct": 28.0,
+      "vento_kmh": 13.2,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          5
-        ],
         [
           1797537600,
           0.0,
@@ -8361,6 +8341,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -8369,39 +8369,19 @@
       "codigo_ibge": "2900504",
       "lat": -13.4255,
       "lng": -42.0609,
-      "passadas_24h_estimativa_mm": 0.3,
-      "proximas_24h_mm": 0.2,
-      "proximas_48h_mm": 0.2,
-      "proximas_72h_mm": 0.2,
-      "probabilidade_max_24h_pct": 27,
-      "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 35.2,
-      "umidade_pct": 25.0,
-      "vento_kmh": 3.3,
-      "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "passadas_24h_estimativa_mm": 0.1,
+      "proximas_24h_mm": 0.8,
+      "proximas_48h_mm": 0.8,
+      "proximas_72h_mm": 0.8,
+      "probabilidade_max_24h_pct": 31,
+      "pico_horario_72h_mm": 0.3,
+      "temperatura_c": 32.8,
+      "umidade_pct": 28.0,
+      "vento_kmh": 8.6,
+      "chuva_agora_mm": 0.03,
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          15
-        ],
-        [
-          1797526800,
-          0.0,
-          19
-        ],
-        [
-          1797530400,
-          0.0,
-          22
-        ],
-        [
-          1797534000,
-          0.0,
-          22
-        ],
         [
           1797537600,
           0.0,
@@ -8409,7 +8389,7 @@
         ],
         [
           1797541200,
-          0.0,
+          0.1,
           16
         ],
         [
@@ -8489,22 +8469,22 @@
         ],
         [
           1797598800,
-          0.1,
+          0.0,
           8
         ],
         [
           1797602400,
-          0.1,
+          0.2,
           19
         ],
         [
           1797606000,
-          0.0,
+          0.3,
           27
         ],
         [
           1797609600,
-          0.0,
+          0.2,
           31
         ],
         [
@@ -8741,6 +8721,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -8749,39 +8749,19 @@
       "codigo_ibge": "2912202",
       "lat": -13.37685,
       "lng": -41.3261,
-      "passadas_24h_estimativa_mm": 0.5,
+      "passadas_24h_estimativa_mm": 0.1,
       "proximas_24h_mm": 0.0,
-      "proximas_48h_mm": 0.0,
-      "proximas_72h_mm": 0.2,
+      "proximas_48h_mm": 0.1,
+      "proximas_72h_mm": 0.6,
       "probabilidade_max_24h_pct": 0,
-      "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 30.3,
-      "umidade_pct": 39.0,
-      "vento_kmh": 13.9,
+      "pico_horario_72h_mm": 0.2,
+      "temperatura_c": 27.1,
+      "umidade_pct": 42.0,
+      "vento_kmh": 11.5,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          0
-        ],
         [
           1797537600,
           0.0,
@@ -8974,7 +8954,7 @@
         ],
         [
           1797674400,
-          0.0,
+          0.1,
           0
         ],
         [
@@ -9054,32 +9034,32 @@
         ],
         [
           1797732000,
-          0.0,
+          0.1,
           0
         ],
         [
           1797735600,
-          0.0,
+          0.2,
           0
         ],
         [
           1797739200,
-          0.0,
+          0.1,
           2
         ],
         [
           1797742800,
-          0.0,
+          0.1,
           4
         ],
         [
           1797746400,
-          0.1,
+          0.0,
           6
         ],
         [
           1797750000,
-          0.1,
+          0.0,
           6
         ],
         [
@@ -9121,6 +9101,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          1
+        ],
+        [
+          1797789600,
+          0.0,
+          2
+        ],
+        [
+          1797793200,
+          0.0,
+          2
         ]
       ]
     },
@@ -9129,39 +9129,19 @@
       "codigo_ibge": "2917201",
       "lat": -13.87275,
       "lng": -41.4119,
-      "passadas_24h_estimativa_mm": 0.6,
-      "proximas_24h_mm": 1.0,
-      "proximas_48h_mm": 1.0,
-      "proximas_72h_mm": 1.0,
-      "probabilidade_max_24h_pct": 25,
-      "pico_horario_72h_mm": 0.5,
-      "temperatura_c": 35.5,
-      "umidade_pct": 26.0,
-      "vento_kmh": 7.1,
+      "passadas_24h_estimativa_mm": 1.9,
+      "proximas_24h_mm": 0.0,
+      "proximas_48h_mm": 0.0,
+      "proximas_72h_mm": 0.0,
+      "probabilidade_max_24h_pct": 16,
+      "pico_horario_72h_mm": 0.0,
+      "temperatura_c": 31.1,
+      "umidade_pct": 33.0,
+      "vento_kmh": 11.3,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          8
-        ],
-        [
-          1797526800,
-          0.5,
-          19
-        ],
-        [
-          1797530400,
-          0.5,
-          25
-        ],
-        [
-          1797534000,
-          0.0,
-          20
-        ],
         [
           1797537600,
           0.0,
@@ -9501,6 +9481,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -9510,41 +9510,21 @@
       "lat": -14.5798,
       "lng": -41.9751,
       "passadas_24h_estimativa_mm": 0.0,
-      "proximas_24h_mm": 0.1,
-      "proximas_48h_mm": 0.1,
-      "proximas_72h_mm": 0.1,
+      "proximas_24h_mm": 0.0,
+      "proximas_48h_mm": 0.0,
+      "proximas_72h_mm": 0.0,
       "probabilidade_max_24h_pct": 4,
-      "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 37.7,
+      "pico_horario_72h_mm": 0.0,
+      "temperatura_c": 35.8,
       "umidade_pct": 27.0,
-      "vento_kmh": 6.0,
+      "vento_kmh": 13.2,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
         [
-          1797523200,
-          0.0,
-          1
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          1
-        ],
-        [
           1797537600,
-          0.1,
+          0.0,
           3
         ],
         [
@@ -9881,6 +9861,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -9889,39 +9889,19 @@
       "codigo_ibge": "2918605",
       "lat": -13.4966,
       "lng": -41.6011,
-      "passadas_24h_estimativa_mm": 0.0,
+      "passadas_24h_estimativa_mm": 0.5,
       "proximas_24h_mm": 0.0,
       "proximas_48h_mm": 0.0,
       "proximas_72h_mm": 0.0,
-      "probabilidade_max_24h_pct": 22,
+      "probabilidade_max_24h_pct": 14,
       "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 38.6,
-      "umidade_pct": 24.0,
-      "vento_kmh": 1.9,
+      "temperatura_c": 34.7,
+      "umidade_pct": 27.0,
+      "vento_kmh": 13.4,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          7
-        ],
-        [
-          1797526800,
-          0.0,
-          17
-        ],
-        [
-          1797530400,
-          0.0,
-          22
-        ],
-        [
-          1797534000,
-          0.0,
-          17
-        ],
         [
           1797537600,
           0.0,
@@ -10261,6 +10241,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          1
+        ],
+        [
+          1797786000,
+          0.0,
+          2
+        ],
+        [
+          1797789600,
+          0.0,
+          2
+        ],
+        [
+          1797793200,
+          0.0,
+          2
         ]
       ]
     },
@@ -10275,33 +10275,13 @@
       "proximas_72h_mm": 0.0,
       "probabilidade_max_24h_pct": 4,
       "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 38.4,
-      "umidade_pct": 24.0,
-      "vento_kmh": 6.2,
+      "temperatura_c": 35.5,
+      "umidade_pct": 27.0,
+      "vento_kmh": 15.7,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          1
-        ],
-        [
-          1797526800,
-          0.0,
-          1
-        ],
-        [
-          1797530400,
-          0.0,
-          2
-        ],
-        [
-          1797534000,
-          0.0,
-          2
-        ],
         [
           1797537600,
           0.0,
@@ -10641,6 +10621,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -10650,41 +10650,21 @@
       "lat": -13.7993,
       "lng": -42.0422,
       "passadas_24h_estimativa_mm": 0.0,
-      "proximas_24h_mm": 0.1,
-      "proximas_48h_mm": 0.1,
-      "proximas_72h_mm": 0.1,
+      "proximas_24h_mm": 0.3,
+      "proximas_48h_mm": 0.3,
+      "proximas_72h_mm": 0.3,
       "probabilidade_max_24h_pct": 8,
-      "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 38.9,
-      "umidade_pct": 23.0,
-      "vento_kmh": 10.3,
-      "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "pico_horario_72h_mm": 0.2,
+      "temperatura_c": 34.9,
+      "umidade_pct": 32.0,
+      "vento_kmh": 18.6,
+      "chuva_agora_mm": 0.03,
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
         [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          3
-        ],
-        [
           1797537600,
-          0.0,
+          0.2,
           6
         ],
         [
@@ -11021,6 +11001,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -11031,37 +11031,17 @@
       "lng": -41.5263,
       "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.0,
-      "proximas_48h_mm": 0.0,
-      "proximas_72h_mm": 0.3,
-      "probabilidade_max_24h_pct": 16,
+      "proximas_48h_mm": 0.1,
+      "proximas_72h_mm": 0.1,
+      "probabilidade_max_24h_pct": 7,
       "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 35.4,
-      "umidade_pct": 32.0,
-      "vento_kmh": 7.7,
+      "temperatura_c": 33.9,
+      "umidade_pct": 28.0,
+      "vento_kmh": 14.1,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          7
-        ],
-        [
-          1797526800,
-          0.0,
-          13
-        ],
-        [
-          1797530400,
-          0.0,
-          16
-        ],
-        [
-          1797534000,
-          0.0,
-          13
-        ],
         [
           1797537600,
           0.0,
@@ -11284,12 +11264,12 @@
         ],
         [
           1797696000,
-          0.1,
+          0.0,
           2
         ],
         [
           1797699600,
-          0.1,
+          0.0,
           5
         ],
         [
@@ -11401,6 +11381,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          1
         ]
       ]
     },
@@ -11413,35 +11413,15 @@
       "proximas_24h_mm": 0.0,
       "proximas_48h_mm": 0.0,
       "proximas_72h_mm": 0.0,
-      "probabilidade_max_24h_pct": 13,
+      "probabilidade_max_24h_pct": 6,
       "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 37.8,
-      "umidade_pct": 26.0,
-      "vento_kmh": 4.3,
+      "temperatura_c": 36.1,
+      "umidade_pct": 24.0,
+      "vento_kmh": 16.6,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          12
-        ],
-        [
-          1797526800,
-          0.0,
-          13
-        ],
-        [
-          1797530400,
-          0.0,
-          12
-        ],
-        [
-          1797534000,
-          0.0,
-          9
-        ],
         [
           1797537600,
           0.0,
@@ -11779,6 +11759,26 @@
         ],
         [
           1797778800,
+          0.0,
+          0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
           0.0,
           0
         ]
@@ -11795,33 +11795,13 @@
       "proximas_72h_mm": 0.0,
       "probabilidade_max_24h_pct": 0,
       "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 36.3,
-      "umidade_pct": 24.0,
-      "vento_kmh": 9.2,
+      "temperatura_c": 34.3,
+      "umidade_pct": 32.0,
+      "vento_kmh": 16.5,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          0
-        ],
         [
           1797537600,
           0.0,
@@ -12161,6 +12141,26 @@
           1797778800,
           0.0,
           2
+        ],
+        [
+          1797782400,
+          0.0,
+          3
+        ],
+        [
+          1797786000,
+          0.0,
+          5
+        ],
+        [
+          1797789600,
+          0.0,
+          6
+        ],
+        [
+          1797793200,
+          0.0,
+          6
         ]
       ]
     },
@@ -12169,39 +12169,19 @@
       "codigo_ibge": "2925709",
       "lat": -14.69275,
       "lng": -41.7235,
-      "passadas_24h_estimativa_mm": 0.1,
+      "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.0,
       "proximas_48h_mm": 0.0,
-      "proximas_72h_mm": 0.1,
-      "probabilidade_max_24h_pct": 11,
-      "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 35.7,
-      "umidade_pct": 30.0,
-      "vento_kmh": 4.1,
+      "proximas_72h_mm": 0.0,
+      "probabilidade_max_24h_pct": 8,
+      "pico_horario_72h_mm": 0.0,
+      "temperatura_c": 34.7,
+      "umidade_pct": 27.0,
+      "vento_kmh": 12.7,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          11
-        ],
-        [
-          1797526800,
-          0.0,
-          8
-        ],
-        [
-          1797530400,
-          0.0,
-          6
-        ],
-        [
-          1797534000,
-          0.0,
-          5
-        ],
         [
           1797537600,
           0.0,
@@ -12439,7 +12419,7 @@
         ],
         [
           1797706800,
-          0.1,
+          0.0,
           6
         ],
         [
@@ -12541,6 +12521,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -12549,42 +12549,22 @@
       "codigo_ibge": "2926707",
       "lat": -13.62785,
       "lng": -41.73125,
-      "passadas_24h_estimativa_mm": 0.0,
-      "proximas_24h_mm": 0.0,
-      "proximas_48h_mm": 0.0,
-      "proximas_72h_mm": 0.0,
+      "passadas_24h_estimativa_mm": 0.4,
+      "proximas_24h_mm": 0.4,
+      "proximas_48h_mm": 0.4,
+      "proximas_72h_mm": 0.4,
       "probabilidade_max_24h_pct": 14,
-      "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 34.7,
-      "umidade_pct": 24.0,
-      "vento_kmh": 5.1,
+      "pico_horario_72h_mm": 0.4,
+      "temperatura_c": 31.4,
+      "umidade_pct": 31.0,
+      "vento_kmh": 13.2,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
         [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          5
-        ],
-        [
           1797537600,
-          0.0,
+          0.4,
           11
         ],
         [
@@ -12921,6 +12901,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -12929,39 +12929,19 @@
       "codigo_ibge": "2926806",
       "lat": -14.3244,
       "lng": -42.08135,
-      "passadas_24h_estimativa_mm": 0.0,
-      "proximas_24h_mm": 0.5,
-      "proximas_48h_mm": 0.5,
-      "proximas_72h_mm": 0.5,
+      "passadas_24h_estimativa_mm": 0.4,
+      "proximas_24h_mm": 0.1,
+      "proximas_48h_mm": 0.1,
+      "proximas_72h_mm": 0.1,
       "probabilidade_max_24h_pct": 35,
-      "pico_horario_72h_mm": 0.2,
-      "temperatura_c": 36.6,
-      "umidade_pct": 28.0,
-      "vento_kmh": 5.8,
+      "pico_horario_72h_mm": 0.1,
+      "temperatura_c": 33.5,
+      "umidade_pct": 34.0,
+      "vento_kmh": 8.1,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          12
-        ],
-        [
-          1797526800,
-          0.1,
-          11
-        ],
-        [
-          1797530400,
-          0.1,
-          12
-        ],
-        [
-          1797534000,
-          0.2,
-          20
-        ],
         [
           1797537600,
           0.1,
@@ -13301,6 +13281,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -13312,36 +13312,16 @@
       "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.0,
       "proximas_48h_mm": 0.0,
-      "proximas_72h_mm": 0.3,
+      "proximas_72h_mm": 0.0,
       "probabilidade_max_24h_pct": 2,
-      "pico_horario_72h_mm": 0.2,
-      "temperatura_c": 38.1,
-      "umidade_pct": 27.0,
-      "vento_kmh": 10.8,
+      "pico_horario_72h_mm": 0.0,
+      "temperatura_c": 36.6,
+      "umidade_pct": 20.0,
+      "vento_kmh": 13.6,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          0
-        ],
         [
           1797537600,
           0.0,
@@ -13569,12 +13549,12 @@
         ],
         [
           1797699600,
-          0.1,
+          0.0,
           3
         ],
         [
           1797703200,
-          0.2,
+          0.0,
           4
         ],
         [
@@ -13681,6 +13661,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          1
         ]
       ]
     },
@@ -13695,33 +13695,13 @@
       "proximas_72h_mm": 0.0,
       "probabilidade_max_24h_pct": 4,
       "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 38.0,
-      "umidade_pct": 21.0,
-      "vento_kmh": 11.6,
+      "temperatura_c": 36.0,
+      "umidade_pct": 22.0,
+      "vento_kmh": 9.1,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          1
-        ],
         [
           1797537600,
           0.0,
@@ -14061,6 +14041,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -14075,33 +14075,13 @@
       "proximas_72h_mm": 0.1,
       "probabilidade_max_24h_pct": 27,
       "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 35.2,
-      "umidade_pct": 28.0,
-      "vento_kmh": 2.0,
+      "temperatura_c": 33.0,
+      "umidade_pct": 29.0,
+      "vento_kmh": 11.5,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          9
-        ],
-        [
-          1797526800,
-          0.0,
-          6
-        ],
-        [
-          1797530400,
-          0.0,
-          6
-        ],
-        [
-          1797534000,
-          0.0,
-          13
-        ],
         [
           1797537600,
           0.0,
@@ -14441,6 +14421,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -14455,33 +14455,13 @@
       "proximas_72h_mm": 0.1,
       "probabilidade_max_24h_pct": 18,
       "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 38.2,
+      "temperatura_c": 36.6,
       "umidade_pct": 23.0,
-      "vento_kmh": 10.6,
+      "vento_kmh": 12.1,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          14
-        ],
-        [
-          1797526800,
-          0.0,
-          6
-        ],
-        [
-          1797530400,
-          0.0,
-          2
-        ],
-        [
-          1797534000,
-          0.0,
-          4
-        ],
         [
           1797537600,
           0.0,
@@ -14604,12 +14584,12 @@
         ],
         [
           1797624000,
-          0.0,
+          0.1,
           10
         ],
         [
           1797627600,
-          0.1,
+          0.0,
           12
         ],
         [
@@ -14821,6 +14801,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -14829,39 +14829,19 @@
       "codigo_ibge": "2907103",
       "lat": -14.0238,
       "lng": -43.84895,
-      "passadas_24h_estimativa_mm": 0.3,
-      "proximas_24h_mm": 3.5,
-      "proximas_48h_mm": 3.9,
-      "proximas_72h_mm": 3.9,
+      "passadas_24h_estimativa_mm": 0.4,
+      "proximas_24h_mm": 0.2,
+      "proximas_48h_mm": 1.3,
+      "proximas_72h_mm": 1.3,
       "probabilidade_max_24h_pct": 41,
-      "pico_horario_72h_mm": 3.0,
-      "temperatura_c": 38.7,
-      "umidade_pct": 27.0,
-      "vento_kmh": 3.4,
+      "pico_horario_72h_mm": 0.5,
+      "temperatura_c": 37.6,
+      "umidade_pct": 24.0,
+      "vento_kmh": 5.2,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          12
-        ],
-        [
-          1797526800,
-          0.0,
-          5
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          0
-        ],
         [
           1797537600,
           0.0,
@@ -14899,17 +14879,17 @@
         ],
         [
           1797562800,
-          0.0,
+          0.2,
           16
         ],
         [
           1797566400,
-          3.0,
+          0.0,
           25
         ],
         [
           1797570000,
-          0.5,
+          0.0,
           37
         ],
         [
@@ -14989,12 +14969,12 @@
         ],
         [
           1797627600,
-          0.2,
+          0.5,
           6
         ],
         [
           1797631200,
-          0.0,
+          0.3,
           6
         ],
         [
@@ -15004,17 +14984,17 @@
         ],
         [
           1797638400,
-          0.0,
+          0.3,
           6
         ],
         [
           1797642000,
-          0.1,
+          0.0,
           10
         ],
         [
           1797645600,
-          0.1,
+          0.0,
           16
         ],
         [
@@ -15201,6 +15181,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -15209,39 +15209,19 @@
       "codigo_ibge": "2910776",
       "lat": -14.1051,
       "lng": -44.2452,
-      "passadas_24h_estimativa_mm": 0.3,
-      "proximas_24h_mm": 4.7,
-      "proximas_48h_mm": 5.3,
-      "proximas_72h_mm": 5.3,
+      "passadas_24h_estimativa_mm": 0.1,
+      "proximas_24h_mm": 0.2,
+      "proximas_48h_mm": 0.9,
+      "proximas_72h_mm": 0.9,
       "probabilidade_max_24h_pct": 53,
-      "pico_horario_72h_mm": 3.6,
-      "temperatura_c": 36.9,
-      "umidade_pct": 30.0,
-      "vento_kmh": 5.8,
+      "pico_horario_72h_mm": 0.5,
+      "temperatura_c": 36.6,
+      "umidade_pct": 28.0,
+      "vento_kmh": 6.8,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          30
-        ],
-        [
-          1797526800,
-          0.0,
-          20
-        ],
-        [
-          1797530400,
-          0.0,
-          12
-        ],
-        [
-          1797534000,
-          0.0,
-          9
-        ],
         [
           1797537600,
           0.0,
@@ -15274,27 +15254,27 @@
         ],
         [
           1797559200,
-          0.0,
+          0.1,
           3
         ],
         [
           1797562800,
-          0.0,
+          0.1,
           8
         ],
         [
           1797566400,
-          0.8,
+          0.0,
           23
         ],
         [
           1797570000,
-          3.6,
+          0.0,
           43
         ],
         [
           1797573600,
-          0.3,
+          0.0,
           53
         ],
         [
@@ -15389,17 +15369,17 @@
         ],
         [
           1797642000,
-          0.0,
+          0.5,
           10
         ],
         [
           1797645600,
-          0.4,
+          0.2,
           17
         ],
         [
           1797649200,
-          0.2,
+          0.0,
           22
         ],
         [
@@ -15581,6 +15561,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -15591,40 +15591,20 @@
       "lng": -42.8255,
       "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.1,
-      "proximas_48h_mm": 0.1,
-      "proximas_72h_mm": 0.1,
+      "proximas_48h_mm": 0.2,
+      "proximas_72h_mm": 0.2,
       "probabilidade_max_24h_pct": 18,
       "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 39.0,
-      "umidade_pct": 23.0,
-      "vento_kmh": 5.6,
+      "temperatura_c": 36.8,
+      "umidade_pct": 24.0,
+      "vento_kmh": 12.0,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
         [
-          1797523200,
-          0.0,
-          16
-        ],
-        [
-          1797526800,
-          0.0,
-          11
-        ],
-        [
-          1797530400,
-          0.0,
-          8
-        ],
-        [
-          1797534000,
-          0.0,
-          10
-        ],
-        [
           1797537600,
-          0.1,
+          0.0,
           15
         ],
         [
@@ -15639,7 +15619,7 @@
         ],
         [
           1797548400,
-          0.0,
+          0.1,
           18
         ],
         [
@@ -15749,7 +15729,7 @@
         ],
         [
           1797627600,
-          0.0,
+          0.1,
           2
         ],
         [
@@ -15961,6 +15941,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -15969,39 +15969,19 @@
       "codigo_ibge": "2912004",
       "lat": -14.2834,
       "lng": -42.3168,
-      "passadas_24h_estimativa_mm": 0.0,
+      "passadas_24h_estimativa_mm": 0.2,
       "proximas_24h_mm": 0.0,
       "proximas_48h_mm": 0.0,
       "proximas_72h_mm": 0.0,
-      "probabilidade_max_24h_pct": 7,
+      "probabilidade_max_24h_pct": 15,
       "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 38.3,
-      "umidade_pct": 23.0,
-      "vento_kmh": 4.6,
+      "temperatura_c": 35.3,
+      "umidade_pct": 25.0,
+      "vento_kmh": 15.7,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          7
-        ],
-        [
-          1797526800,
-          0.0,
-          4
-        ],
-        [
-          1797530400,
-          0.0,
-          2
-        ],
-        [
-          1797534000,
-          0.0,
-          2
-        ],
         [
           1797537600,
           0.0,
@@ -16341,6 +16321,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -16349,42 +16349,22 @@
       "codigo_ibge": "2913408",
       "lat": -13.8339,
       "lng": -42.7314,
-      "passadas_24h_estimativa_mm": 0.3,
-      "proximas_24h_mm": 0.2,
-      "proximas_48h_mm": 0.2,
-      "proximas_72h_mm": 0.2,
+      "passadas_24h_estimativa_mm": 0.1,
+      "proximas_24h_mm": 0.0,
+      "proximas_48h_mm": 0.0,
+      "proximas_72h_mm": 0.0,
       "probabilidade_max_24h_pct": 37,
-      "pico_horario_72h_mm": 0.2,
-      "temperatura_c": 36.8,
-      "umidade_pct": 26.0,
-      "vento_kmh": 8.1,
+      "pico_horario_72h_mm": 0.0,
+      "temperatura_c": 34.3,
+      "umidade_pct": 29.0,
+      "vento_kmh": 4.8,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
         [
-          1797523200,
-          0.0,
-          16
-        ],
-        [
-          1797526800,
-          0.0,
-          9
-        ],
-        [
-          1797530400,
-          0.0,
-          6
-        ],
-        [
-          1797534000,
-          0.0,
-          15
-        ],
-        [
           1797537600,
-          0.2,
+          0.0,
           30
         ],
         [
@@ -16721,6 +16701,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -16729,47 +16729,27 @@
       "codigo_ibge": "2917334",
       "lat": -14.4908,
       "lng": -43.5449,
-      "passadas_24h_estimativa_mm": 0.7,
-      "proximas_24h_mm": 2.0,
-      "proximas_48h_mm": 2.0,
-      "proximas_72h_mm": 2.0,
+      "passadas_24h_estimativa_mm": 0.9,
+      "proximas_24h_mm": 1.1,
+      "proximas_48h_mm": 1.1,
+      "proximas_72h_mm": 1.1,
       "probabilidade_max_24h_pct": 25,
-      "pico_horario_72h_mm": 1.0,
-      "temperatura_c": 36.8,
-      "umidade_pct": 34.0,
-      "vento_kmh": 3.8,
+      "pico_horario_72h_mm": 0.5,
+      "temperatura_c": 36.2,
+      "umidade_pct": 31.0,
+      "vento_kmh": 3.3,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
         [
-          1797523200,
-          0.0,
-          23
-        ],
-        [
-          1797526800,
-          0.0,
-          15
-        ],
-        [
-          1797530400,
-          0.0,
-          10
-        ],
-        [
-          1797534000,
-          0.0,
-          11
-        ],
-        [
           1797537600,
-          0.3,
+          0.0,
           14
         ],
         [
           1797541200,
-          0.1,
+          0.0,
           16
         ],
         [
@@ -16789,17 +16769,17 @@
         ],
         [
           1797555600,
-          0.2,
+          0.1,
           19
         ],
         [
           1797559200,
-          1.0,
+          0.3,
           23
         ],
         [
           1797562800,
-          0.4,
+          0.1,
           25
         ],
         [
@@ -16809,12 +16789,12 @@
         ],
         [
           1797570000,
-          0.0,
+          0.5,
           19
         ],
         [
           1797573600,
-          0.0,
+          0.1,
           14
         ],
         [
@@ -17099,6 +17079,26 @@
         ],
         [
           1797778800,
+          0.0,
+          0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
           0.0,
           0
         ]
@@ -17109,39 +17109,19 @@
       "codigo_ibge": "2917409",
       "lat": -14.8056,
       "lng": -42.33265,
-      "passadas_24h_estimativa_mm": 0.0,
-      "proximas_24h_mm": 0.0,
-      "proximas_48h_mm": 0.0,
-      "proximas_72h_mm": 0.0,
-      "probabilidade_max_24h_pct": 15,
-      "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 35.6,
-      "umidade_pct": 28.0,
-      "vento_kmh": 7.6,
+      "passadas_24h_estimativa_mm": 0.1,
+      "proximas_24h_mm": 0.1,
+      "proximas_48h_mm": 0.1,
+      "proximas_72h_mm": 0.1,
+      "probabilidade_max_24h_pct": 10,
+      "pico_horario_72h_mm": 0.1,
+      "temperatura_c": 34.5,
+      "umidade_pct": 29.0,
+      "vento_kmh": 5.6,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          15
-        ],
-        [
-          1797526800,
-          0.0,
-          12
-        ],
-        [
-          1797530400,
-          0.0,
-          10
-        ],
-        [
-          1797534000,
-          0.0,
-          10
-        ],
         [
           1797537600,
           0.0,
@@ -17154,7 +17134,7 @@
         ],
         [
           1797544800,
-          0.0,
+          0.1,
           9
         ],
         [
@@ -17481,6 +17461,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -17489,39 +17489,19 @@
       "codigo_ibge": "2919405",
       "lat": -14.6118,
       "lng": -42.45835,
-      "passadas_24h_estimativa_mm": 0.3,
+      "passadas_24h_estimativa_mm": 0.5,
       "proximas_24h_mm": 0.0,
       "proximas_48h_mm": 0.0,
       "proximas_72h_mm": 0.0,
-      "probabilidade_max_24h_pct": 24,
+      "probabilidade_max_24h_pct": 13,
       "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 36.3,
-      "umidade_pct": 28.0,
-      "vento_kmh": 5.3,
+      "temperatura_c": 34.1,
+      "umidade_pct": 32.0,
+      "vento_kmh": 2.0,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          24
-        ],
-        [
-          1797526800,
-          0.0,
-          20
-        ],
-        [
-          1797530400,
-          0.0,
-          16
-        ],
-        [
-          1797534000,
-          0.0,
-          14
-        ],
         [
           1797537600,
           0.0,
@@ -17861,6 +17841,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -17875,33 +17875,13 @@
       "proximas_72h_mm": 0.0,
       "probabilidade_max_24h_pct": 7,
       "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 38.4,
-      "umidade_pct": 20.0,
-      "vento_kmh": 15.3,
+      "temperatura_c": 35.4,
+      "umidade_pct": 23.0,
+      "vento_kmh": 6.7,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          2
-        ],
         [
           1797537600,
           0.0,
@@ -18241,6 +18221,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -18250,38 +18250,18 @@
       "lat": -14.12915,
       "lng": -43.66035,
       "passadas_24h_estimativa_mm": 0.4,
-      "proximas_24h_mm": 1.7,
-      "proximas_48h_mm": 1.7,
-      "proximas_72h_mm": 1.7,
+      "proximas_24h_mm": 0.6,
+      "proximas_48h_mm": 0.6,
+      "proximas_72h_mm": 0.6,
       "probabilidade_max_24h_pct": 39,
-      "pico_horario_72h_mm": 1.0,
-      "temperatura_c": 37.9,
-      "umidade_pct": 31.0,
+      "pico_horario_72h_mm": 0.4,
+      "temperatura_c": 36.8,
+      "umidade_pct": 25.0,
       "vento_kmh": 2.3,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          11
-        ],
-        [
-          1797526800,
-          0.0,
-          7
-        ],
-        [
-          1797530400,
-          0.0,
-          4
-        ],
-        [
-          1797534000,
-          0.0,
-          4
-        ],
         [
           1797537600,
           0.0,
@@ -18314,22 +18294,22 @@
         ],
         [
           1797559200,
-          0.4,
+          0.0,
           12
         ],
         [
           1797562800,
-          0.1,
+          0.2,
           16
         ],
         [
           1797566400,
-          1.0,
+          0.4,
           25
         ],
         [
           1797570000,
-          0.2,
+          0.0,
           35
         ],
         [
@@ -18621,6 +18601,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -18629,39 +18629,19 @@
       "codigo_ibge": "2921054",
       "lat": -13.8541,
       "lng": -42.9557,
-      "passadas_24h_estimativa_mm": 0.1,
-      "proximas_24h_mm": 0.0,
-      "proximas_48h_mm": 0.1,
-      "proximas_72h_mm": 0.1,
+      "passadas_24h_estimativa_mm": 0.4,
+      "proximas_24h_mm": 0.5,
+      "proximas_48h_mm": 0.7,
+      "proximas_72h_mm": 0.7,
       "probabilidade_max_24h_pct": 16,
-      "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 39.8,
-      "umidade_pct": 22.0,
-      "vento_kmh": 3.2,
-      "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "pico_horario_72h_mm": 0.4,
+      "temperatura_c": 36.5,
+      "umidade_pct": 27.0,
+      "vento_kmh": 6.0,
+      "chuva_agora_mm": 0.1,
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          11
-        ],
-        [
-          1797526800,
-          0.0,
-          12
-        ],
-        [
-          1797530400,
-          0.0,
-          12
-        ],
-        [
-          1797534000,
-          0.0,
-          13
-        ],
         [
           1797537600,
           0.0,
@@ -18669,7 +18649,7 @@
         ],
         [
           1797541200,
-          0.0,
+          0.4,
           12
         ],
         [
@@ -18774,22 +18754,22 @@
         ],
         [
           1797616800,
-          0.0,
+          0.1,
           2
         ],
         [
           1797620400,
-          0.1,
+          0.0,
           7
         ],
         [
           1797624000,
-          0.0,
+          0.1,
           13
         ],
         [
           1797627600,
-          0.0,
+          0.1,
           16
         ],
         [
@@ -19001,6 +18981,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -19009,39 +19009,19 @@
       "codigo_ibge": "2921807",
       "lat": -14.9679,
       "lng": -42.3277,
-      "passadas_24h_estimativa_mm": 0.1,
-      "proximas_24h_mm": 0.3,
-      "proximas_48h_mm": 0.3,
-      "proximas_72h_mm": 0.3,
-      "probabilidade_max_24h_pct": 19,
-      "pico_horario_72h_mm": 0.2,
-      "temperatura_c": 34.3,
-      "umidade_pct": 31.0,
-      "vento_kmh": 7.8,
-      "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "passadas_24h_estimativa_mm": 0.0,
+      "proximas_24h_mm": 0.5,
+      "proximas_48h_mm": 0.5,
+      "proximas_72h_mm": 0.5,
+      "probabilidade_max_24h_pct": 18,
+      "pico_horario_72h_mm": 0.4,
+      "temperatura_c": 31.3,
+      "umidade_pct": 38.0,
+      "vento_kmh": 5.4,
+      "chuva_agora_mm": 0.1,
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          19
-        ],
-        [
-          1797526800,
-          0.0,
-          17
-        ],
-        [
-          1797530400,
-          0.0,
-          16
-        ],
-        [
-          1797534000,
-          0.0,
-          17
-        ],
         [
           1797537600,
           0.0,
@@ -19049,7 +19029,7 @@
         ],
         [
           1797541200,
-          0.2,
+          0.4,
           18
         ],
         [
@@ -19381,6 +19361,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -19389,39 +19389,19 @@
       "codigo_ibge": "2923407",
       "lat": -14.1951,
       "lng": -43.20285,
-      "passadas_24h_estimativa_mm": 0.1,
+      "passadas_24h_estimativa_mm": 0.2,
       "proximas_24h_mm": 0.1,
       "proximas_48h_mm": 0.1,
       "proximas_72h_mm": 0.1,
-      "probabilidade_max_24h_pct": 25,
+      "probabilidade_max_24h_pct": 20,
       "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 38.9,
-      "umidade_pct": 27.0,
-      "vento_kmh": 1.5,
+      "temperatura_c": 38.0,
+      "umidade_pct": 23.0,
+      "vento_kmh": 10.4,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          25
-        ],
-        [
-          1797526800,
-          0.0,
-          17
-        ],
-        [
-          1797530400,
-          0.0,
-          10
-        ],
-        [
-          1797534000,
-          0.0,
-          8
-        ],
         [
           1797537600,
           0.0,
@@ -19759,6 +19739,26 @@
         ],
         [
           1797778800,
+          0.0,
+          0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
           0.0,
           0
         ]
@@ -19771,37 +19771,17 @@
       "lng": -42.241,
       "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.1,
-      "proximas_48h_mm": 0.4,
-      "proximas_72h_mm": 0.4,
+      "proximas_48h_mm": 0.1,
+      "proximas_72h_mm": 0.1,
       "probabilidade_max_24h_pct": 18,
-      "pico_horario_72h_mm": 0.3,
-      "temperatura_c": 39.1,
-      "umidade_pct": 19.0,
-      "vento_kmh": 5.6,
+      "pico_horario_72h_mm": 0.1,
+      "temperatura_c": 36.2,
+      "umidade_pct": 25.0,
+      "vento_kmh": 10.6,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          6
-        ],
         [
           1797537600,
           0.0,
@@ -19914,7 +19894,7 @@
         ],
         [
           1797616800,
-          0.3,
+          0.0,
           6
         ],
         [
@@ -20141,6 +20121,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -20151,37 +20151,17 @@
       "lng": -42.6798,
       "passadas_24h_estimativa_mm": 0.0,
       "proximas_24h_mm": 0.0,
-      "proximas_48h_mm": 0.2,
-      "proximas_72h_mm": 0.2,
+      "proximas_48h_mm": 0.1,
+      "proximas_72h_mm": 0.1,
       "probabilidade_max_24h_pct": 18,
       "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 37.1,
-      "umidade_pct": 25.0,
-      "vento_kmh": 8.5,
+      "temperatura_c": 35.7,
+      "umidade_pct": 27.0,
+      "vento_kmh": 2.7,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          14
-        ],
-        [
-          1797526800,
-          0.0,
-          6
-        ],
-        [
-          1797530400,
-          0.0,
-          2
-        ],
-        [
-          1797534000,
-          0.0,
-          4
-        ],
         [
           1797537600,
           0.0,
@@ -20309,7 +20289,7 @@
         ],
         [
           1797627600,
-          0.1,
+          0.0,
           12
         ],
         [
@@ -20521,6 +20501,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -20529,39 +20529,19 @@
       "codigo_ibge": "2930006",
       "lat": -14.574,
       "lng": -43.1621,
-      "passadas_24h_estimativa_mm": 0.0,
-      "proximas_24h_mm": 1.0,
-      "proximas_48h_mm": 1.7,
-      "proximas_72h_mm": 1.7,
+      "passadas_24h_estimativa_mm": 0.1,
+      "proximas_24h_mm": 0.6,
+      "proximas_48h_mm": 0.7,
+      "proximas_72h_mm": 0.7,
       "probabilidade_max_24h_pct": 41,
-      "pico_horario_72h_mm": 0.5,
-      "temperatura_c": 38.4,
-      "umidade_pct": 28.0,
-      "vento_kmh": 1.9,
-      "chuva_agora_mm": 0.05,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "pico_horario_72h_mm": 0.2,
+      "temperatura_c": 37.2,
+      "umidade_pct": 25.0,
+      "vento_kmh": 3.7,
+      "chuva_agora_mm": 0.0,
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.2,
-          20
-        ],
-        [
-          1797526800,
-          0.0,
-          13
-        ],
-        [
-          1797530400,
-          0.0,
-          8
-        ],
-        [
-          1797534000,
-          0.0,
-          8
-        ],
         [
           1797537600,
           0.0,
@@ -20579,7 +20559,7 @@
         ],
         [
           1797548400,
-          0.3,
+          0.0,
           34
         ],
         [
@@ -20594,17 +20574,17 @@
         ],
         [
           1797559200,
-          0.3,
+          0.1,
           34
         ],
         [
           1797562800,
-          0.2,
+          0.1,
           27
         ],
         [
           1797566400,
-          0.0,
+          0.2,
           19
         ],
         [
@@ -20679,7 +20659,7 @@
         ],
         [
           1797620400,
-          0.5,
+          0.1,
           15
         ],
         [
@@ -20899,6 +20879,26 @@
         ],
         [
           1797778800,
+          0.0,
+          0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
           0.0,
           0
         ]
@@ -20915,33 +20915,13 @@
       "proximas_72h_mm": 0.0,
       "probabilidade_max_24h_pct": 9,
       "pico_horario_72h_mm": 0.0,
-      "temperatura_c": 37.8,
-      "umidade_pct": 20.0,
-      "vento_kmh": 12.3,
+      "temperatura_c": 34.9,
+      "umidade_pct": 22.0,
+      "vento_kmh": 15.5,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          0
-        ],
-        [
-          1797526800,
-          0.0,
-          0
-        ],
-        [
-          1797530400,
-          0.0,
-          0
-        ],
-        [
-          1797534000,
-          0.0,
-          2
-        ],
         [
           1797537600,
           0.0,
@@ -21281,6 +21261,26 @@
           1797778800,
           0.0,
           0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
+          0.0,
+          0
         ]
       ]
     },
@@ -21289,39 +21289,19 @@
       "codigo_ibge": "2932606",
       "lat": -14.7268,
       "lng": -42.71235,
-      "passadas_24h_estimativa_mm": 0.0,
-      "proximas_24h_mm": 0.2,
-      "proximas_48h_mm": 0.3,
-      "proximas_72h_mm": 0.4,
+      "passadas_24h_estimativa_mm": 0.1,
+      "proximas_24h_mm": 0.0,
+      "proximas_48h_mm": 0.0,
+      "proximas_72h_mm": 0.0,
       "probabilidade_max_24h_pct": 29,
-      "pico_horario_72h_mm": 0.1,
-      "temperatura_c": 38.5,
+      "pico_horario_72h_mm": 0.0,
+      "temperatura_c": 36.4,
       "umidade_pct": 24.0,
-      "vento_kmh": 6.5,
+      "vento_kmh": 9.7,
       "chuva_agora_mm": 0.0,
-      "chuva_agora_horario_utc": "2026-12-17T16:00:00Z",
+      "chuva_agora_horario_utc": "2026-12-17T20:30:00Z",
       "chuva_agora_intervalo_segundos": 900,
       "serie_horaria": [
-        [
-          1797523200,
-          0.0,
-          24
-        ],
-        [
-          1797526800,
-          0.0,
-          17
-        ],
-        [
-          1797530400,
-          0.0,
-          12
-        ],
-        [
-          1797534000,
-          0.0,
-          12
-        ],
         [
           1797537600,
           0.0,
@@ -21334,7 +21314,7 @@
         ],
         [
           1797544800,
-          0.1,
+          0.0,
           21
         ],
         [
@@ -21349,7 +21329,7 @@
         ],
         [
           1797555600,
-          0.1,
+          0.0,
           25
         ],
         [
@@ -21539,7 +21519,7 @@
         ],
         [
           1797692400,
-          0.1,
+          0.0,
           4
         ],
         [
@@ -21564,7 +21544,7 @@
         ],
         [
           1797710400,
-          0.1,
+          0.0,
           6
         ],
         [
@@ -21659,6 +21639,26 @@
         ],
         [
           1797778800,
+          0.0,
+          0
+        ],
+        [
+          1797782400,
+          0.0,
+          0
+        ],
+        [
+          1797786000,
+          0.0,
+          0
+        ],
+        [
+          1797789600,
+          0.0,
+          0
+        ],
+        [
+          1797793200,
           0.0,
           0
         ]
