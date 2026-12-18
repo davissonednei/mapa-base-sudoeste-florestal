@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T19:52:17.108769Z",
+  "atualizado_em": "2026-12-18T23:10:17.182736Z",
   "eventos": [
     {
       "id_evento": 7247648,
@@ -19421,7 +19421,7 @@
       "pais": "BRA",
       "municipio": "Conde - BA",
       "terra_indigena": null,
-      "unidade_conservacao": "ÁREA DE PROTEÇÃO AMBIENTAL PLATAFORMA CONTINENTAL DO LITORAL NORTE, ÁREA DE PROTEÇÃO AMBIENTAL LITORAL NORTE",
+      "unidade_conservacao": "ÁREA DE PROTEÇÃO AMBIENTAL LITORAL NORTE, ÁREA DE PROTEÇÃO AMBIENTAL PLATAFORMA CONTINENTAL DO LITORAL NORTE",
       "quilombola": null,
       "projeto_assentamento": null,
       "retangulo_envolvente": {
@@ -26732,7 +26732,7 @@
       "status_evento": "Ativo",
       "dt_minima": "2026-12-16T16:43:00Z",
       "dt_maxima": "2026-12-18T16:49:00Z",
-      "dt_ultima_visao": "2026-12-18T19:30:21Z",
+      "dt_ultima_visao": "2026-12-18T22:10:21Z",
       "persistencia_dias": 2,
       "area_total_evento": 4.552702124608114,
       "latitude": -12.872267877566399,
@@ -31393,7 +31393,7 @@
       "pais": "BRA",
       "municipio": "Cairu - BA",
       "terra_indigena": null,
-      "unidade_conservacao": "ÁREA DE PROTEÇÃO AMBIENTAL DAS ILHAS DE TINHARÉ E BOIPEBA, ÁREA DE PROTEÇÃO AMBIENTAL CAMINHOS ECOLÓGICOS DA BOA ESPERANÇA",
+      "unidade_conservacao": "ÁREA DE PROTEÇÃO AMBIENTAL CAMINHOS ECOLÓGICOS DA BOA ESPERANÇA, ÁREA DE PROTEÇÃO AMBIENTAL DAS ILHAS DE TINHARÉ E BOIPEBA",
       "quilombola": null,
       "projeto_assentamento": null,
       "retangulo_envolvente": {
@@ -37044,7 +37044,7 @@
       "status_evento": "Ativo",
       "dt_minima": "2026-12-17T16:26:00Z",
       "dt_maxima": "2026-12-18T16:49:00Z",
-      "dt_ultima_visao": "2026-12-18T19:10:21Z",
+      "dt_ultima_visao": "2026-12-18T20:00:21Z",
       "persistencia_dias": 1,
       "area_total_evento": 4.404855850355763,
       "latitude": -13.072047776680392,
@@ -39080,7 +39080,7 @@
       "status_evento": "Ativo",
       "dt_minima": "2026-12-18T03:32:00Z",
       "dt_maxima": "2026-12-18T16:49:00Z",
-      "dt_ultima_visao": "2026-12-18T19:30:21Z",
+      "dt_ultima_visao": "2026-12-18T20:10:21Z",
       "persistencia_dias": 0,
       "area_total_evento": 1.7127004794711478,
       "latitude": -10.614130468352299,
@@ -43556,7 +43556,7 @@
       "status_evento": "Ativo",
       "dt_minima": "2026-12-18T16:49:00Z",
       "dt_maxima": "2026-12-18T16:49:00Z",
-      "dt_ultima_visao": "2026-12-18T19:30:21Z",
+      "dt_ultima_visao": "2026-12-18T19:40:21Z",
       "persistencia_dias": 0,
       "area_total_evento": 1.6684916140366932,
       "latitude": -11.152267086440409,
