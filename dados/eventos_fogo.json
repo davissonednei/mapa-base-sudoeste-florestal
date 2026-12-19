@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T23:10:17.182736Z",
+  "atualizado_em": "2026-12-19T02:01:39.184372Z",
   "eventos": [
     {
       "id_evento": 7247648,
@@ -22513,7 +22513,7 @@
       "pais": "BRA",
       "municipio": "Boa Nova - BA",
       "terra_indigena": null,
-      "unidade_conservacao": "PARQUE NACIONAL DE BOA NOVA, REFÚGIO DE VIDA SILVESTRE DE BOA NOVA",
+      "unidade_conservacao": "REFÚGIO DE VIDA SILVESTRE DE BOA NOVA, PARQUE NACIONAL DE BOA NOVA",
       "quilombola": null,
       "projeto_assentamento": null,
       "retangulo_envolvente": {
@@ -39447,7 +39447,7 @@
       "terra_indigena": null,
       "unidade_conservacao": null,
       "quilombola": null,
-      "projeto_assentamento": "PA RIACHO DOS CAVALOS, PA REUNIDAS JOSÉ ROSA",
+      "projeto_assentamento": "PA REUNIDAS JOSÉ ROSA, PA RIACHO DOS CAVALOS",
       "retangulo_envolvente": {
         "type": "Polygon",
         "crs": {
