@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "2026-12-18T15:42:41Z",
-  "ultima_tentativa": "2026-12-18T23:45:25Z",
-  "consulta_ok": false,
+  "atualizado_em": "2026-12-19T02:44:11Z",
+  "ultima_tentativa": "2026-12-19T02:44:11Z",
   "disponivel": true,
+  "consulta_ok": true,
   "avisos": [
     {
       "id": "28921",
@@ -57,25 +57,6 @@
       "url": "https://avisos.inmet.gov.br/28921"
     },
     {
-      "id": "28922",
-      "tipo": "Baixa Umidade",
-      "severidade": "Perigo",
-      "inicio": "2026-12-18",
-      "fim": "2026-12-18",
-      "hora_inicio": "11:00",
-      "hora_fim": "18:00",
-      "janela": "2026-12-18 11:00 até 2026-12-18 18:00",
-      "descricao": "Baixa Umidade",
-      "riscos": "Umidade relativa do ar variando entre 20% e 12%. Risco de incêndios florestais e à saúde. Ressecamento da pele, desconforto nos olhos, boca e nariz.",
-      "instrucoes": "Beba bastante líquido.\nAtividades físicas não são recomendadas.\nEvite exposição ao sol nas horas mais quentes do dia.\nUse hidratante para pele e umidifique o ambiente.\nObtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193).",
-      "municipios": [
-        "Carinhanha",
-        "Macaúbas",
-        "Malhada"
-      ],
-      "url": "https://avisos.inmet.gov.br/28922"
-    },
-    {
       "id": "28863",
       "tipo": "Onda de Calor",
       "severidade": "Grande Perigo",
@@ -123,6 +104,5 @@
       "url": "https://avisos.inmet.gov.br/28863"
     }
   ],
-  "fonte": "INMET (dados preservados da última consulta bem-sucedida)",
-  "erro": "HTTPSConnectionPool(host='apiprevmet3.inmet.gov.br', port=443): Max retries exceeded with url: /avisos/ativos (Caused by ConnectTimeoutError(<HTTPSConnection(ho"
+  "fonte": "INMET (apenas avisos vigentes no instante da consulta)"
 }
