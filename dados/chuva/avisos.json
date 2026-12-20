@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-20T00:47:57Z",
-  "ultima_tentativa": "2026-12-20T00:47:57Z",
+  "atualizado_em": "2026-12-20T05:44:04Z",
+  "ultima_tentativa": "2026-12-20T05:44:04Z",
   "disponivel": true,
   "consulta_ok": true,
   "avisos": [
@@ -55,53 +55,6 @@
         "Érico Cardoso"
       ],
       "url": "https://avisos.inmet.gov.br/28921"
-    },
-    {
-      "id": "28863",
-      "tipo": "Onda de Calor",
-      "severidade": "Grande Perigo",
-      "inicio": "2026-12-09",
-      "fim": "2026-12-19",
-      "hora_inicio": "10:55",
-      "hora_fim": "23:59",
-      "janela": "2026-12-09 10:55 até 2026-12-19 23:59",
-      "descricao": "Onda de Calor",
-      "riscos": "Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias.",
-      "instrucoes": "Contate a Defesa Civil (telefone: 199).",
-      "municipios": [
-        "Abaíra",
-        "Botuporã",
-        "Brumado",
-        "Caculé",
-        "Caetité",
-        "Candiba",
-        "Carinhanha",
-        "Caturama",
-        "Dom Basílio",
-        "Feira da Mata",
-        "Guanambi",
-        "Ibiassucê",
-        "Ibicoara",
-        "Igaporã",
-        "Iuiu",
-        "Jussiape",
-        "Lagoa Real",
-        "Licínio de Almeida",
-        "Livramento de Nossa Senhora",
-        "Macaúbas",
-        "Malhada",
-        "Matina",
-        "Palmas de Monte Alto",
-        "Paramirim",
-        "Pindaí",
-        "Rio de Contas",
-        "Rio do Antônio",
-        "Sebastião Laranjeiras",
-        "Tanque Novo",
-        "Urandi",
-        "Érico Cardoso"
-      ],
-      "url": "https://avisos.inmet.gov.br/28863"
     }
   ],
   "fonte": "INMET (apenas avisos vigentes no instante da consulta)"
