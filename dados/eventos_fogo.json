@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-20T13:47:37.246628Z",
+  "atualizado_em": "2026-12-20T17:57:14.102223Z",
   "eventos": [
     {
       "id_evento": 7247648,
@@ -6349,7 +6349,7 @@
     },
     {
       "id_evento": 7298795,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-15T16:05:00Z",
       "dt_maxima": "2026-12-19T16:30:00Z",
       "dt_ultima_visao": "2026-12-19T16:30:00Z",
@@ -6665,7 +6665,7 @@
     },
     {
       "id_evento": 7298808,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-15T16:05:00Z",
       "dt_maxima": "2026-12-19T16:30:00Z",
       "dt_ultima_visao": "2026-12-19T19:30:21Z",
@@ -7917,7 +7917,7 @@
     },
     {
       "id_evento": 7299323,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-15T17:02:00Z",
       "dt_maxima": "2026-12-19T16:30:00Z",
       "dt_ultima_visao": "2026-12-19T16:30:00Z",
@@ -10441,7 +10441,7 @@
     },
     {
       "id_evento": 7302253,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-16T15:45:00Z",
       "dt_maxima": "2026-12-19T17:28:00Z",
       "dt_ultima_visao": "2026-12-19T17:28:00Z",
@@ -12077,7 +12077,7 @@
       "pais": "BRA",
       "municipio": "Conde - BA",
       "terra_indigena": null,
-      "unidade_conservacao": "ÁREA DE PROTEÇÃO AMBIENTAL LITORAL NORTE, ÁREA DE PROTEÇÃO AMBIENTAL PLATAFORMA CONTINENTAL DO LITORAL NORTE",
+      "unidade_conservacao": "ÁREA DE PROTEÇÃO AMBIENTAL PLATAFORMA CONTINENTAL DO LITORAL NORTE, ÁREA DE PROTEÇÃO AMBIENTAL LITORAL NORTE",
       "quilombola": null,
       "projeto_assentamento": null,
       "retangulo_envolvente": {
@@ -15177,7 +15177,7 @@
       "pais": "BRA",
       "municipio": "Boa Nova - BA",
       "terra_indigena": null,
-      "unidade_conservacao": "REFÚGIO DE VIDA SILVESTRE DE BOA NOVA, PARQUE NACIONAL DE BOA NOVA",
+      "unidade_conservacao": "PARQUE NACIONAL DE BOA NOVA, REFÚGIO DE VIDA SILVESTRE DE BOA NOVA",
       "quilombola": null,
       "projeto_assentamento": null,
       "retangulo_envolvente": {
@@ -21741,7 +21741,7 @@
     },
     {
       "id_evento": 7305257,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-17T03:51:00Z",
       "dt_maxima": "2026-12-19T15:48:00Z",
       "dt_ultima_visao": "2026-12-19T15:48:00Z",
@@ -22977,7 +22977,7 @@
     },
     {
       "id_evento": 7305282,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-17T03:53:00Z",
       "dt_maxima": "2026-12-19T16:30:00Z",
       "dt_ultima_visao": "2026-12-19T16:30:00Z",
@@ -24569,7 +24569,7 @@
       "pais": "BRA",
       "municipio": "Cairu - BA",
       "terra_indigena": null,
-      "unidade_conservacao": "ÁREA DE PROTEÇÃO AMBIENTAL DAS ILHAS DE TINHARÉ E BOIPEBA, ÁREA DE PROTEÇÃO AMBIENTAL CAMINHOS ECOLÓGICOS DA BOA ESPERANÇA",
+      "unidade_conservacao": "ÁREA DE PROTEÇÃO AMBIENTAL CAMINHOS ECOLÓGICOS DA BOA ESPERANÇA, ÁREA DE PROTEÇÃO AMBIENTAL DAS ILHAS DE TINHARÉ E BOIPEBA",
       "quilombola": null,
       "projeto_assentamento": null,
       "retangulo_envolvente": {
@@ -25833,7 +25833,7 @@
     },
     {
       "id_evento": 7305762,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-17T15:28:00Z",
       "dt_maxima": "2026-12-19T16:30:00Z",
       "dt_ultima_visao": "2026-12-19T16:30:00Z",
@@ -32651,7 +32651,7 @@
       "terra_indigena": null,
       "unidade_conservacao": null,
       "quilombola": null,
-      "projeto_assentamento": "PA REUNIDAS JOSÉ ROSA, PA RIACHO DOS CAVALOS",
+      "projeto_assentamento": "PA RIACHO DOS CAVALOS, PA REUNIDAS JOSÉ ROSA",
       "retangulo_envolvente": {
         "type": "Polygon",
         "crs": {
@@ -33889,7 +33889,7 @@
     },
     {
       "id_evento": 7308957,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-18T16:05:00Z",
       "dt_maxima": "2026-12-19T17:28:00Z",
       "dt_ultima_visao": "2026-12-19T17:28:00Z",
@@ -37115,7 +37115,7 @@
     },
     {
       "id_evento": 7309618,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-18T16:49:00Z",
       "dt_maxima": "2026-12-19T15:48:00Z",
       "dt_ultima_visao": "2026-12-19T15:48:00Z",
@@ -40279,7 +40279,7 @@
     },
     {
       "id_evento": 7311954,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-19T15:45:00Z",
       "dt_maxima": "2026-12-19T16:30:00Z",
       "dt_ultima_visao": "2026-12-19T16:30:00Z",
@@ -40611,7 +40611,7 @@
     },
     {
       "id_evento": 7311956,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-19T15:45:00Z",
       "dt_maxima": "2026-12-19T16:30:00Z",
       "dt_ultima_visao": "2026-12-19T16:30:00Z",
@@ -41223,10 +41223,10 @@
     },
     {
       "id_evento": 7312014,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-19T15:48:00Z",
       "dt_maxima": "2026-12-19T17:28:00Z",
-      "dt_ultima_visao": "2026-12-19T21:20:21Z",
+      "dt_ultima_visao": "2026-12-20T16:50:21Z",
       "persistencia_dias": 0,
       "area_total_evento": 1.618651409875772,
       "latitude": -11.530968984952358,
@@ -41563,7 +41563,7 @@
     },
     {
       "id_evento": 7312016,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-19T15:48:00Z",
       "dt_maxima": "2026-12-19T16:30:00Z",
       "dt_ultima_visao": "2026-12-19T16:30:00Z",
@@ -41875,7 +41875,7 @@
     },
     {
       "id_evento": 7312017,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-19T15:48:00Z",
       "dt_maxima": "2026-12-19T16:30:00Z",
       "dt_ultima_visao": "2026-12-19T16:30:00Z",
@@ -42167,7 +42167,7 @@
     },
     {
       "id_evento": 7312019,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-19T15:48:00Z",
       "dt_maxima": "2026-12-19T15:48:00Z",
       "dt_ultima_visao": "2026-12-19T15:48:00Z",
@@ -42839,7 +42839,7 @@
     },
     {
       "id_evento": 7312025,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-19T15:48:00Z",
       "dt_maxima": "2026-12-19T16:30:00Z",
       "dt_ultima_visao": "2026-12-19T16:30:00Z",
@@ -43155,7 +43155,7 @@
     },
     {
       "id_evento": 7312029,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-19T15:48:00Z",
       "dt_maxima": "2026-12-19T16:30:00Z",
       "dt_ultima_visao": "2026-12-19T16:30:00Z",
@@ -43539,7 +43539,7 @@
     },
     {
       "id_evento": 7312073,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-19T15:48:00Z",
       "dt_maxima": "2026-12-19T15:48:00Z",
       "dt_ultima_visao": "2026-12-19T15:48:00Z",
@@ -43879,7 +43879,7 @@
     },
     {
       "id_evento": 7312075,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-19T15:48:00Z",
       "dt_maxima": "2026-12-19T17:28:00Z",
       "dt_ultima_visao": "2026-12-19T17:28:00Z",
@@ -44203,7 +44203,7 @@
     },
     {
       "id_evento": 7312076,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-19T15:48:00Z",
       "dt_maxima": "2026-12-19T17:28:00Z",
       "dt_ultima_visao": "2026-12-20T13:00:21Z",
@@ -44659,7 +44659,7 @@
     },
     {
       "id_evento": 7312267,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-19T16:30:00Z",
       "dt_maxima": "2026-12-19T16:30:00Z",
       "dt_ultima_visao": "2026-12-19T16:30:00Z",
