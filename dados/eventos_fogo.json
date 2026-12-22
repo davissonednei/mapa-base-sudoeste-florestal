@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T21:25:09.169241Z",
+  "atualizado_em": "2026-12-22T02:45:29.747071Z",
   "eventos": [
     {
       "id_evento": 7247648,
@@ -14091,7 +14091,7 @@
       "terra_indigena": null,
       "unidade_conservacao": null,
       "quilombola": null,
-      "projeto_assentamento": "PA REUNIDAS JOSÉ ROSA, PA RIACHO DOS CAVALOS",
+      "projeto_assentamento": "PA RIACHO DOS CAVALOS, PA REUNIDAS JOSÉ ROSA",
       "retangulo_envolvente": {
         "type": "Polygon",
         "crs": {
@@ -21559,7 +21559,7 @@
       "pais": "BRA",
       "municipio": "Lençóis - BA",
       "terra_indigena": null,
-      "unidade_conservacao": "ÁREA DE PROTEÇÃO AMBIENTAL MARIMBUS / IRAQUARA, PARQUE NACIONAL DA CHAPADA DIAMANTINA",
+      "unidade_conservacao": "PARQUE NACIONAL DA CHAPADA DIAMANTINA, ÁREA DE PROTEÇÃO AMBIENTAL MARIMBUS / IRAQUARA",
       "quilombola": null,
       "projeto_assentamento": null,
       "retangulo_envolvente": {
@@ -33753,7 +33753,7 @@
       "pais": "BRA",
       "municipio": "Formosa do Rio Preto - BA",
       "terra_indigena": null,
-      "unidade_conservacao": "ESTAÇÃO ECOLÓGICA SERRA GERAL DO TOCANTINS, ÁREA DE PROTEÇÃO AMBIENTAL DO RIO PRETO",
+      "unidade_conservacao": "ÁREA DE PROTEÇÃO AMBIENTAL DO RIO PRETO, ESTAÇÃO ECOLÓGICA SERRA GERAL DO TOCANTINS",
       "quilombola": null,
       "projeto_assentamento": null,
       "retangulo_envolvente": {
