@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-24T07:19:06Z",
-  "ultima_tentativa": "2026-12-24T07:19:06Z",
+  "atualizado_em": "2026-12-24T14:56:30Z",
+  "ultima_tentativa": "2026-12-24T14:56:30Z",
   "disponivel": true,
   "consulta_ok": true,
   "avisos": [
@@ -9,10 +9,10 @@
       "tipo": "Baixa Umidade",
       "severidade": "Perigo Potencial",
       "inicio": "2026-12-23",
-      "fim": "2026-12-25",
+      "fim": "2026-12-28",
       "hora_inicio": "10:00",
       "hora_fim": "22:00",
-      "janela": "2026-12-23 10:00 até 2026-12-25 22:00",
+      "janela": "2026-12-23 10:00 até 2026-12-28 22:00",
       "descricao": "Baixa Umidade",
       "riscos": "Umidade relativa do ar variando entre 30% e 20%. Baixo risco de incêndios florestais e à saúde.",
       "instrucoes": "Beba bastante líquido.\nEvite desgaste físico nas horas mais secas.\nEvite exposição ao sol nas horas mais quentes do dia.\nObtenha mais informações junto à Defesa Civil (telefone 199) e ao Corpo de Bombeiros (telefone 193).",
