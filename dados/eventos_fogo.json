@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T00:02:13.044684Z",
+  "atualizado_em": "2026-12-25T05:27:50.501365Z",
   "eventos": [
     {
       "id_evento": 7270493,
@@ -13469,7 +13469,7 @@
     },
     {
       "id_evento": 7315986,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-21T03:17:00Z",
       "dt_maxima": "2026-12-24T04:01:00Z",
       "dt_ultima_visao": "2026-12-24T04:01:00Z",
@@ -13845,7 +13845,7 @@
     },
     {
       "id_evento": 7315998,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-21T03:19:00Z",
       "dt_maxima": "2026-12-24T04:04:00Z",
       "dt_ultima_visao": "2026-12-24T04:04:00Z",
@@ -19285,7 +19285,7 @@
     },
     {
       "id_evento": 7318900,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-22T03:57:00Z",
       "dt_maxima": "2026-12-24T04:01:00Z",
       "dt_ultima_visao": "2026-12-24T04:01:00Z",
@@ -23173,7 +23173,7 @@
     },
     {
       "id_evento": 7319502,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-22T15:35:00Z",
       "dt_maxima": "2026-12-24T04:01:00Z",
       "dt_ultima_visao": "2026-12-24T04:01:00Z",
@@ -30057,7 +30057,7 @@
     },
     {
       "id_evento": 7322450,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-23T04:23:00Z",
       "dt_maxima": "2026-12-24T04:01:00Z",
       "dt_ultima_visao": "2026-12-24T04:01:00Z",
@@ -33499,7 +33499,7 @@
     },
     {
       "id_evento": 7322895,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-23T16:11:00Z",
       "dt_maxima": "2026-12-24T04:01:00Z",
       "dt_ultima_visao": "2026-12-24T04:01:00Z",
@@ -34893,7 +34893,7 @@
     },
     {
       "id_evento": 7322901,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-23T16:11:00Z",
       "dt_maxima": "2026-12-24T04:01:00Z",
       "dt_ultima_visao": "2026-12-24T04:01:00Z",
@@ -36273,7 +36273,7 @@
     },
     {
       "id_evento": 7322909,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-23T16:11:00Z",
       "dt_maxima": "2026-12-24T04:04:00Z",
       "dt_ultima_visao": "2026-12-24T04:04:00Z",
@@ -38517,7 +38517,7 @@
     },
     {
       "id_evento": 7323578,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-23T16:54:00Z",
       "dt_maxima": "2026-12-24T04:04:00Z",
       "dt_ultima_visao": "2026-12-24T04:04:00Z",
@@ -39117,7 +39117,7 @@
     },
     {
       "id_evento": 7323737,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-23T16:56:00Z",
       "dt_maxima": "2026-12-24T04:01:00Z",
       "dt_ultima_visao": "2026-12-24T04:01:00Z",
@@ -40349,7 +40349,7 @@
     },
     {
       "id_evento": 7325899,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-24T03:19:00Z",
       "dt_maxima": "2026-12-24T04:01:00Z",
       "dt_ultima_visao": "2026-12-24T04:01:00Z",
@@ -41725,7 +41725,7 @@
     },
     {
       "id_evento": 7326036,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-24T04:04:00Z",
       "dt_maxima": "2026-12-24T04:59:00Z",
       "dt_ultima_visao": "2026-12-24T04:59:00Z",
