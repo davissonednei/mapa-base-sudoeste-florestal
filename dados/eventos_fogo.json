@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-28T21:41:37.101837Z",
+  "atualizado_em": "2026-12-29T03:58:53.543147Z",
   "eventos": [
     {
       "id_evento": 7270493,
-      "status_evento": "Ativo",
+      "status_evento": "Em observação",
       "dt_minima": "2026-12-04T03:38:00Z",
       "dt_maxima": "2026-12-28T03:44:00Z",
       "dt_ultima_visao": "2026-12-28T03:44:00Z",
@@ -13731,7 +13731,7 @@
       "pais": "BRA",
       "municipio": "Ilhéus - BA",
       "terra_indigena": null,
-      "unidade_conservacao": "PARQUE ESTADUAL PONTA DA TULHA, ÁREA DE PROTEÇÃO AMBIENTAL LAGOA ENCANTADA",
+      "unidade_conservacao": "ÁREA DE PROTEÇÃO AMBIENTAL LAGOA ENCANTADA, PARQUE ESTADUAL PONTA DA TULHA",
       "quilombola": null,
       "projeto_assentamento": null,
       "retangulo_envolvente": {
@@ -18670,7 +18670,7 @@
       "status_evento": "Em observação",
       "dt_minima": "2026-12-26T03:23:00Z",
       "dt_maxima": "2026-12-26T04:23:00Z",
-      "dt_ultima_visao": "2026-12-28T21:20:21Z",
+      "dt_ultima_visao": "2026-12-28T21:30:21Z",
       "persistencia_dias": 0,
       "area_total_evento": 1.1289640727281953,
       "latitude": -12.575498662749094,
@@ -30716,7 +30716,7 @@
       "status_evento": "Ativo",
       "dt_minima": "2026-12-28T03:46:00Z",
       "dt_maxima": "2026-12-28T04:27:00Z",
-      "dt_ultima_visao": "2026-12-28T04:27:00Z",
+      "dt_ultima_visao": "2026-12-28T22:40:21Z",
       "persistencia_dias": 0,
       "area_total_evento": 1.6865695191219803,
       "latitude": -14.254994546755356,
