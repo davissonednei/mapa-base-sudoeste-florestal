@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T21:30:20.981850Z",
+  "atualizado_em": "2026-12-31T01:50:29.962176Z",
   "eventos": [
     {
       "id_evento": 7270493,
@@ -6548,7 +6548,7 @@
       "status_evento": "Ativo",
       "dt_minima": "2026-12-26T03:23:00Z",
       "dt_maxima": "2026-12-30T03:49:00Z",
-      "dt_ultima_visao": "2026-12-30T03:49:00Z",
+      "dt_ultima_visao": "2026-12-30T21:30:21Z",
       "persistencia_dias": 4,
       "area_total_evento": 1.9651001500508571,
       "latitude": -11.670088867922267,
@@ -26944,7 +26944,7 @@
       "status_evento": "Ativo",
       "dt_minima": "2026-12-29T16:00:00Z",
       "dt_maxima": "2026-12-30T17:21:00Z",
-      "dt_ultima_visao": "2026-12-30T21:10:21Z",
+      "dt_ultima_visao": "2026-12-31T00:40:21Z",
       "persistencia_dias": 1,
       "area_total_evento": 9.372430490056384,
       "latitude": -13.715026987840535,
@@ -26955,7 +26955,7 @@
       "terra_indigena": null,
       "unidade_conservacao": null,
       "quilombola": null,
-      "projeto_assentamento": "PA CURRAL DAS VARGENS, PAQ ESPECIAL QUILOMBOLA RIO DAS RÃS",
+      "projeto_assentamento": "PAQ ESPECIAL QUILOMBOLA RIO DAS RÃS, PA CURRAL DAS VARGENS",
       "retangulo_envolvente": {
         "type": "Polygon",
         "crs": {
