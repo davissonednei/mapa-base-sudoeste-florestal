@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T23:31:09.816888Z",
+  "atualizado_em": "2027-01-02T03:37:12.098545Z",
   "eventos": [
     {
       "id_evento": 7270493,
@@ -10374,7 +10374,7 @@
       "status_evento": "Ativo",
       "dt_minima": "2026-12-29T16:00:00Z",
       "dt_maxima": "2027-01-01T04:53:00Z",
-      "dt_ultima_visao": "2027-01-01T16:00:21Z",
+      "dt_ultima_visao": "2027-01-02T01:00:21Z",
       "persistencia_dias": 2,
       "area_total_evento": 14.083355508994321,
       "latitude": -13.721695619268214,
